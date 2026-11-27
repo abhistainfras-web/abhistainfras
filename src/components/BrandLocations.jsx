@@ -13,17 +13,7 @@ const CORRIDORS = [
     gradient: 'from-emerald-900 to-slate-900',
     tag: 'Highest Appreciation'
   },
-  {
-    id: 'kothur',
-    name: 'Kothur & Shadnagar',
-    region: 'South Hyderabad Industrial Hub',
-    highways: 'Bangalore Highway NH-44 • Airport SEZ',
-    highlights: 'Amazon Data Center, GMR Aerospace, P&G, Johnson & Johnson, 20 mins to RGIA Airport.',
-    venturesCount: '3 Ventures (Orchid Bloom, Florance, Seven Oaks)',
-    filterKey: 'Kothur',
-    gradient: 'from-slate-900 to-emerald-950',
-    tag: 'Industrial Belt'
-  },
+  
   {
     id: 'shamirpet',
     name: 'Shamirpet & Medchal',

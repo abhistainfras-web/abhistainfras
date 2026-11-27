@@ -22,7 +22,7 @@ export default function BrandPillars() {
     {
       icon: TrendingUp,
       title: 'Strategic High-Growth Corridors',
-      desc: 'We strictly acquire land along upcoming expressways and industrial hubs—Patancheru ORR, NH-44 Kothur, Shamirpet, and South Bengaluru.'
+      desc: 'We strictly acquire land along upcoming expressways and industrial hubs—Patancheru ORR, Shamirpet Genome Valley, and South Bengaluru.'
     }
   ];
 

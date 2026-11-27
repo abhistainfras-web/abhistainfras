@@ -20,7 +20,7 @@ export default function SmartLandMatcher({ onOpenVisitModal }) {
 
   const corridors = [
     { id: 'west', label: 'West Hyderabad (Patancheru / ORR Exit 3)', desc: '20-25 mins from Neopolis, Financial District & IIT Hyderabad' },
-    { id: 'south', label: 'South Hyderabad (Kothur / NH-44)', desc: 'Bangalore Highway near Airport SEZ & Amazon Data Centers' },
+    
     { id: 'north', label: 'North Hyderabad (Shamirpet)', desc: 'Genome Valley Biotech Hub, lush green ecology & BITS Pilani' },
     { id: 'bengaluru', label: 'Bengaluru South & Peripheral', desc: 'Electronic City connectivity, high tech expansion corridor' }
   ];

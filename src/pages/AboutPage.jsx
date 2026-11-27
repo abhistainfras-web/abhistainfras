@@ -7,27 +7,22 @@ import AnimatedCounter from '../components/AnimatedCounter';
 export default function AboutPage({ onOpenVisitModal }) {
   const milestones = [
     {
-      year: '2006',
-      title: 'Foundation Under Anuradha Properties',
-      desc: 'Mr. M. Ramachandra Reddy entered the South Indian real estate landscape with a foundational commitment to zero-litigation open plot developments.'
+      year: '2016',
+      title: 'Incorporation of Abhista Infra Developers',
+      desc: 'Formally incorporated Abhista Infra with complete backward integration—investing in company-owned heavy machinery, road rollers, and in-house legal cadres.'
     },
     {
-      year: '2012',
+      year: '2019',
       title: 'Expansion into Greenfield Farmlands',
       desc: 'Pioneered managed agro-estates and gated farm plot investments around Hyderabad’s upcoming Outer Ring Road (ORR) growth zones.'
     },
     {
-      year: '2016',
-      title: 'Incorporation of Abhista Infra Developers',
-      desc: 'Formally incorporated Abhista Infra with complete backward integration—investing in company-owned heavy machinery, road rollers, and legal due diligence cadred.'
+      year: '2022',
+      title: 'Biotech Corridors & Bengaluru Footprint',
+      desc: 'Acquired prime land banks along Shamirpet Genome Valley and Bengaluru southern corridors, serving institutional and NRI investors.'
     },
     {
-      year: '2020',
-      title: 'Bengaluru Highway & Biotech Corridors',
-      desc: 'Acquired prime land banks along Bangalore Highway (NH-44 Kothur-Shadnagar) and Shamirpet Genome Valley, serving institutional and NRI investors.'
-    },
-    {
-      year: '2024+',
+      year: '2026',
       title: 'Flagship Benchmark Deliveries',
       desc: '1,200+ acres masterplanned, 25+ delivered ventures, and over 10,000 delighted land owners across South India.'
     }
@@ -50,7 +45,7 @@ export default function AboutPage({ onOpenVisitModal }) {
               Heritage of Distinction
             </span>
             <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight mt-3">
-              18+ Years of Unassailable Trust & Ethical Land Banking.
+              A Decade of Unassailable Trust & Ethical Land Banking.
             </h1>
             <p className="text-base sm:text-lg text-slate-600 mt-3 leading-relaxed">
               Founded on the bedrock of complete legal transparency, backward integration, and Vedic Vaastu compliance, Abhista Infras transforms raw land into appreciating, generational wealth.
@@ -92,7 +87,7 @@ export default function AboutPage({ onOpenVisitModal }) {
             </h2>
 
             <blockquote className="border-l-4 border-[#FDB813] pl-4 text-sm sm:text-base text-slate-700 italic leading-relaxed">
-              "When I began in 2006 with Anuradha Properties, my guiding rule was simple: never accept a rupee of investor capital until our own legal advocates have verified 30 years of revenue link documents. Today, under Abhista Infras, we maintain that sacred pledge with company-owned machinery, punctual layout development, and spot registration."
+              "When I founded Abhista Infras in 2016, my guiding rule was simple: never accept a rupee of investor capital until our own legal advocates have verified 30 years of revenue link documents. Today, we maintain that sacred pledge with company-owned machinery, punctual layout development, and spot registration."
             </blockquote>
 
             <p className="text-sm text-slate-600 leading-relaxed">
@@ -102,9 +97,9 @@ export default function AboutPage({ onOpenVisitModal }) {
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-slate-100 text-center">
               <div>
                 <div className="text-3xl font-extrabold text-[#d99600]">
-                  <AnimatedCounter end={18} start={0} suffix="+" duration={1600} />
+                  <AnimatedCounter end={10} start={0} suffix="+" duration={1600} />
                 </div>
-                <div className="text-xs text-slate-500 font-semibold mt-1">Years Track Record</div>
+                <div className="text-xs text-slate-500 font-semibold mt-1">Years of Abhista Infras</div>
               </div>
               <div>
                 <div className="text-3xl font-extrabold text-[#d99600]">

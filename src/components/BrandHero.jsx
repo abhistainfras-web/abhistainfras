@@ -107,7 +107,7 @@ export default function BrandHero({
               >
                 <option value="all">All Locations</option>
                 <option value="Patancheru">Patancheru / Begumpet (ORR)</option>
-                <option value="Kothur">Kothur & Shadnagar (NH-44)</option>
+                
                 <option value="Shamirpet">Shamirpet (Biotech Hub)</option>
                 <option value="Shabad">Chegur / Shabad (Bangalore Hwy)</option>
                 <option value="Bengaluru">Bengaluru South (Jigani & Kanakapura)</option>
@@ -159,8 +159,8 @@ export default function BrandHero({
         {/* Brand Key Stats Row */}
         <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-6 text-center border-t border-slate-200 pt-10">
           <div>
-            <div className="text-3xl sm:text-4xl font-extrabold text-[#d99600]">18+ Years</div>
-            <div className="text-xs text-slate-600 font-semibold mt-1">Heritage (Est. 2006)</div>
+            <div className="text-3xl sm:text-4xl font-extrabold text-[#d99600]">Est. 2016</div>
+            <div className="text-xs text-slate-600 font-semibold mt-1">Abhista Infras</div>
           </div>
           <div>
             <div className="text-3xl sm:text-4xl font-extrabold text-[#d99600]">100+ Acres</div>

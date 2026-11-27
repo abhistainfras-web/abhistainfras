@@ -95,7 +95,7 @@ export default function CompletedProjectsPage() {
                 Bengaluru Completed Projects ({BENGALURU_COMPLETED_PROJECTS.length})
               </h2>
             </div>
-            <span className="text-xs text-slate-500 font-semibold">Established Since 2006</span>
+            <span className="text-xs text-slate-500 font-semibold">Established Since 2016</span>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">

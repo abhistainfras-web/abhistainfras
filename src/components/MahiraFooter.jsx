@@ -61,7 +61,7 @@ export default function MahiraFooter({ onOpenViewingModal }) {
           <div className="space-y-3">
             <span className="font-serif text-lg tracking-[0.2em] font-semibold text-white block">ABHISTA INFRA’S</span>
             <p className="text-[11px] text-[#fbf1d3]/60 leading-relaxed font-light">
-              Pioneering luxury agriculture farmlands and HMDA residential communities in Hyderabad & Bengaluru. Founded by {COMPANY_INFO.founder}.
+              Pioneering luxury agriculture farmlands and HMDA residential communities in Hyderabad & Bengaluru. Established in 2016 by {COMPANY_INFO.founder}.
             </p>
             <div className="pt-2 text-[11px] text-[#e8c87a]">
               Built with {COMPANY_INFO.model}
@@ -72,7 +72,7 @@ export default function MahiraFooter({ onOpenViewingModal }) {
             <span className="text-[10px] uppercase tracking-[0.3em] font-semibold text-[#e8c87a] block">Key Ventures</span>
             <ul className="space-y-2 text-xs font-light">
               <li><a href="#explore" className="hover:text-[#e8c87a] transition-colors">Arrjava Farms (Patancheru)</a></li>
-              <li><a href="#explore" className="hover:text-[#e8c87a] transition-colors">Orchid Bloom HMDA (Kothur)</a></li>
+              <li><a href="#explore" className="hover:text-[#e8c87a] transition-colors">Orchid Bloom HMDA</a></li>
               <li><a href="#explore" className="hover:text-[#e8c87a] transition-colors">Oak Tree Farms (Shamirpet)</a></li>
               <li><a href="#explore" className="hover:text-[#e8c87a] transition-colors">Mirai Farms (85 Acres, NH-44)</a></li>
               <li><a href="#explore" className="hover:text-[#e8c87a] transition-colors">Serene Luxury Villas (Bengaluru)</a></li>

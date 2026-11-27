@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, Calendar, ShieldCheck, CheckCircle2, Car, MapPin, Phone, User, Clock, ArrowRight } from 'lucide-react';
+import { X, Calendar, ShieldCheck, CheckCircle2, MapPin, Phone, User, Clock, ArrowRight } from 'lucide-react';
 import { COMPANY_INFO, PROPERTIES } from '../data/properties';
 
 export default function ViewingModal({
@@ -11,10 +11,9 @@ export default function ViewingModal({
   const property = selectedProperty || targetProperty;
   const [selectedVenture, setSelectedVenture] = useState(property?.title || 'Arrjava Farms, Patancheru');
   const [date, setDate] = useState('');
+  const [timeSlot, setTimeSlot] = useState('morning');
   const [fullName, setFullName] = useState('');
   const [phone, setPhone] = useState('');
-  const [pickupOption, setPickupOption] = useState('company-cab'); // 'company-cab' | 'self-drive'
-  const [pickupArea, setPickupArea] = useState('Madhapur / Hitec City');
   const [isSubmitted, setIsSubmitted] = useState(false);
 
   if (isOpen === false) return null;
@@ -54,13 +53,13 @@ export default function ViewingModal({
               />
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-amber-200 bg-amber-50 text-amber-900 text-[10px] uppercase tracking-widest font-bold mb-2">
                 <ShieldCheck className="w-3.5 h-3.5 text-amber-700" />
-                Complimentary Site Visit
+                Book Site Visit
               </div>
               <h3 className="text-2xl font-bold text-slate-900">
-                Book a Free Site Inspection
+                Book a Site Visit
               </h3>
               <p className="text-xs text-slate-500 mt-1">
-                Company AC cab pickup and drop included from any location in Hyderabad.
+                Schedule a direct on-site walkthrough with our senior land advisors.
               </p>
             </div>
 
@@ -84,7 +83,7 @@ export default function ViewingModal({
                 </select>
               </div>
 
-              {/* Date & Mode */}
+              {/* Date & Time Slot */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
                   <label className="text-[10px] font-bold uppercase tracking-wider text-slate-500 block mb-1">
@@ -101,34 +100,18 @@ export default function ViewingModal({
 
                 <div>
                   <label className="text-[10px] font-bold uppercase tracking-wider text-slate-500 block mb-1">
-                    Transport Preference
+                    Preferred Time Slot
                   </label>
                   <select
-                    value={pickupOption}
-                    onChange={(e) => setPickupOption(e.target.value)}
+                    value={timeSlot}
+                    onChange={(e) => setTimeSlot(e.target.value)}
                     className="w-full px-3 py-2 rounded-xl border border-slate-300 text-slate-800 text-xs font-semibold focus:outline-none focus:border-emerald-600 bg-slate-50"
                   >
-                    <option value="company-cab">Free AC Cab Pickup</option>
-                    <option value="self-drive">Self-Drive / Direct Meet</option>
+                    <option value="morning">Morning (10:00 AM – 1:00 PM)</option>
+                    <option value="afternoon">Afternoon (2:00 PM – 5:00 PM)</option>
                   </select>
                 </div>
               </div>
-
-              {/* Pickup Area */}
-              {pickupOption === 'company-cab' && (
-                <div>
-                  <label className="text-[10px] font-bold uppercase tracking-wider text-slate-500 block mb-1">
-                    Pickup Location in Hyderabad
-                  </label>
-                  <input
-                    type="text"
-                    placeholder="e.g. Madhapur, Gachibowli, Kukatpally, Banjara Hills"
-                    value={pickupArea}
-                    onChange={(e) => setPickupArea(e.target.value)}
-                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-slate-800 text-xs focus:outline-none focus:border-emerald-600 bg-slate-50"
-                  />
-                </div>
-              )}
 
               {/* Name & Phone */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -165,10 +148,10 @@ export default function ViewingModal({
               <div className="pt-2">
                 <button
                   type="submit"
-                  className="w-full py-3 rounded-xl bg-[#FDB813] hover:bg-[#e6a50e] text-slate-950 font-bold text-xs tracking-wider uppercase transition-all shadow-md flex items-center justify-center gap-2"
+                  className="w-full py-3.5 rounded-xl bg-[#FDB813] hover:bg-[#e6a50e] text-slate-950 font-bold text-xs tracking-wider uppercase transition-all shadow-md flex items-center justify-center gap-2"
                 >
                   <Calendar className="w-4 h-4" />
-                  <span>Confirm Free Site Visit</span>
+                  <span>Confirm Site Visit</span>
                 </button>
               </div>
 
@@ -189,13 +172,13 @@ export default function ViewingModal({
             </h3>
 
             <p className="text-xs text-slate-600 max-w-sm mx-auto leading-relaxed">
-              Thank you, <strong>{fullName || 'Sir/Madam'}</strong>. Our site coordinator will call you at <strong>{phone}</strong> to confirm your vehicle pickup for <strong>{selectedVenture}</strong>.
+              Thank you, <strong>{fullName || 'Sir/Madam'}</strong>. Our site coordinator will call you at <strong>{phone}</strong> to coordinate your site visit for <strong>{selectedVenture}</strong>.
             </p>
 
             <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 text-left space-y-1">
               <div><strong>Venture:</strong> {selectedVenture}</div>
               <div><strong>Date:</strong> {date || 'Upcoming Weekend'}</div>
-              <div><strong>Pickup:</strong> {pickupOption === 'company-cab' ? pickupArea : 'Self-Drive to Site'}</div>
+              <div><strong>Time Slot:</strong> {timeSlot === 'morning' ? 'Morning (10:00 AM – 1:00 PM)' : 'Afternoon (2:00 PM – 5:00 PM)'}</div>
             </div>
 
             <div className="pt-2 flex flex-col sm:flex-row gap-3">
@@ -203,14 +186,14 @@ export default function ViewingModal({
                 href={`https://wa.me/917075528334?text=Hello%20Abhista,%20I%20have%20scheduled%20a%20site%20visit%20for%20${encodeURIComponent(selectedVenture)}.`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-600 text-white font-semibold text-xs tracking-wider uppercase transition-colors text-center"
+                className="flex-1 py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-1.5 transition-colors shadow-sm"
               >
-                Send WhatsApp Confirmation
+                <span>Chat on WhatsApp</span>
               </a>
 
               <button
                 onClick={handleReset}
-                className="flex-1 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-100 text-slate-700 font-semibold text-xs tracking-wider uppercase transition-colors"
+                className="flex-1 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider transition-colors"
               >
                 Done
               </button>

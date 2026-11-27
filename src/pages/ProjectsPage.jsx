@@ -43,6 +43,7 @@ export default function ProjectsPage({ onOpenVisitModal }) {
     if (selectedTab === 'farmland') return p.category === 'farmland';
     if (selectedTab === 'residential') return p.category === 'residential';
     if (selectedTab === 'ongoing') return p.status === 'ongoing';
+    if (selectedTab === 'upcoming') return p.status === 'upcoming';
     if (selectedTab === 'completed') return p.status === 'completed';
 
     return true;
@@ -50,16 +51,17 @@ export default function ProjectsPage({ onOpenVisitModal }) {
 
   const categories = [
     { id: 'all', label: `All Ventures (${PROPERTIES.length})` },
+    { id: 'ongoing', label: 'Ongoing Projects (2)' },
+    { id: 'upcoming', label: 'Upcoming Projects (3)' },
+    { id: 'completed', label: 'Delivered Benchmarks (6)' },
     { id: 'farmland', label: 'Organic Farmlands' },
     { id: 'residential', label: 'HMDA & Residential' },
-    { id: 'ongoing', label: 'Ongoing Projects' },
-    { id: 'completed', label: 'Delivered Benchmarks' },
   ];
 
   const locations = [
     { id: 'all', label: 'All Corridors' },
     { id: 'Patancheru', label: 'Patancheru / ORR Exit 3' },
-    { id: 'Kothur', label: 'Kothur & Shadnagar (NH-44)' },
+    
     { id: 'Shamirpet', label: 'Shamirpet (Biotech Hub)' },
     { id: 'Bengaluru', label: 'Bengaluru South' },
   ];
@@ -226,9 +228,9 @@ export default function ProjectsPage({ onOpenVisitModal }) {
                       {item.tag}
                     </span>
                     <span className={`px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider text-white shadow-sm ${
-                      item.status === 'ongoing' ? 'bg-emerald-700' : 'bg-slate-700'
+                      item.status === 'ongoing' ? 'bg-emerald-700' : item.status === 'upcoming' ? 'bg-blue-600' : 'bg-slate-700'
                     }`}>
-                      {item.status === 'ongoing' ? 'Ongoing' : 'Delivered'}
+                      {item.status === 'ongoing' ? 'Ongoing' : item.status === 'upcoming' ? 'Upcoming' : 'Delivered'}
                     </span>
                   </div>
                 </Link>

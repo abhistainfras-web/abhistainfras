@@ -52,7 +52,7 @@ export default function InteractiveStudioPage({ onOpenVisitModal }) {
             Need Guided Assistance from Our Senior Land Advisory Team?
           </h3>
           <p className="text-sm text-slate-300 mt-2">
-            Speak directly with our technical land planning team at Kakatiya Hills, Madhapur HQ or schedule a chauffeured site visit.
+            Speak directly with our technical land planning team at Kakatiya Hills, Madhapur HQ or schedule a site visit.
           </p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
             <button

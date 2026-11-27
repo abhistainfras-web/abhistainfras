@@ -14,7 +14,7 @@ export default function BrandStory() {
             Our Heritage & Values
           </span>
           <h2 className="text-3xl sm:text-5xl font-bold text-slate-900 tracking-tight mt-4 mb-4">
-            Building South India's Most Trusted Land Bank Since 2006.
+            Building South India's Most Trusted Land Bank Since 2016.
           </h2>
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
             Founded under the vision of Mr. M. Ramachandra Reddy, Abhista Infra has transformed open land development into a structured, transparent, and high-yielding asset class for discerning families and investors.
@@ -47,22 +47,22 @@ export default function BrandStory() {
                 </p>
                 <div className="pt-2">
                   <span className="inline-block px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider bg-amber-500/10 text-[#b37a00] border border-amber-500/20">
-                    18+ Years Direct Stewardship
+                    Direct Developer Stewardship Since 2016
                   </span>
                 </div>
               </div>
             </div>
 
             <blockquote className="text-sm sm:text-base text-slate-700 leading-relaxed italic">
-              "When we started our journey in 2006 under Anuradha Properties and scaled into Abhista Infra in 2016, real estate was fraught with ambiguous paperwork, delayed layout development, and broken promises. We made a binding commitment: every single square yard we sell must have unassailable 30-year link titles, prompt registration, and complete infrastructure developed before handover."
+              "When we established Abhista Infra in 2016, real estate was fraught with ambiguous paperwork, delayed layout development, and broken promises. We made a binding commitment: every single square yard we sell must have unassailable 30-year link titles, prompt registration, and complete infrastructure developed before handover."
             </blockquote>
 
             <div className="border-t border-slate-200 pt-6 grid grid-cols-3 gap-4 text-center sm:text-left">
               <div>
                 <div className="text-2xl sm:text-3xl font-black text-slate-900">
-                  <AnimatedCounter end={2006} start={1990} duration={1600} useIndianFormat={false} />
+                  <AnimatedCounter end={2016} start={2000} duration={1600} useIndianFormat={false} />
                 </div>
-                <div className="text-[11px] text-slate-500 font-semibold mt-0.5">Foundation of Trust</div>
+                <div className="text-[11px] text-slate-500 font-semibold mt-0.5">Established Year</div>
               </div>
               <div>
                 <div className="text-2xl sm:text-3xl font-black text-[#b37a00]">

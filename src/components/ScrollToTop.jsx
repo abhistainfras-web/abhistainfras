@@ -5,15 +5,19 @@ import { PROPERTIES } from '../data/properties';
 const ROUTE_META = {
   '/': {
     title: 'Abhista Infras | Farmlands & Gated Communities Hyderabad',
-    desc: 'Abhista Infras — 18+ years of trust in premium gated layouts, organic farmlands, and luxury villas across Hyderabad & Bengaluru.'
+    desc: 'Abhista Infras — Trust in premium gated layouts, organic farmlands, and luxury villas across Hyderabad & Bengaluru since 2016.'
   },
   '/projects': {
     title: 'All 11 Ventures & Farmlands | Abhista Infras Portfolio',
     desc: 'Explore all 11 masterplanned organic farmlands and HMDA-approved gated communities along Hyderabad & Bengaluru expressways.'
   },
   '/ongoing-projects': {
-    title: 'Ongoing Projects | Arrjava, Orchid Bloom, Oak Tree, Mirai | Abhista Infras',
+    title: 'Ongoing Projects | Arrjava Farms & Oak Tree Farms | Abhista Infras',
     desc: 'Explore active ongoing plotted ventures and agro-retreats with company-owned machinery development and spot registration.'
+  },
+  '/upcoming-projects': {
+    title: 'Upcoming Projects | Serene Villas, Polam & Mirai Farms | Abhista Infras',
+    desc: 'Discover our upcoming plotted and villa developments across Hyderabad & Bengaluru with early investor allocations.'
   },
   '/completed-projects': {
     title: 'Completed Benchmarks & Delivered Landmarks | Abhista Infras',
@@ -21,16 +25,16 @@ const ROUTE_META = {
   },
   '/corridors': {
     title: 'Strategic Growth Corridors | Outer Ring Road (ORR) & NH-44 | Abhista Infras',
-    desc: 'Discover high-yield real estate corridors: Patancheru ORR Exit 3, Kothur NH-44, Shamirpet Genome Valley, and Bengaluru South.'
+    desc: 'Discover high-yield real estate corridors: Patancheru ORR Exit 3, Shamirpet Genome Valley, and Bengaluru South.'
   },
   
   '/about': {
     title: 'About Abhista & Leadership | Mr. M. Ramachandra Reddy | Abhista Infras',
-    desc: '18+ years of unassailable trust, backward integration, and direct stewardship under Founder Mr. M. Ramachandra Reddy.'
+    desc: 'A decade of unassailable trust, backward integration, and direct stewardship under Founder Mr. M. Ramachandra Reddy.'
   },
   '/history': {
-    title: 'Our History & Achievements (2006 – 2026) | Anuradha to Abhista Infras',
-    desc: 'Interactive chronicle of 18+ years of land banking: from Anuradha Properties in 2006 to 10,000+ satisfied landowners in 2026.'
+    title: 'Our History & Achievements (Since 2016) | Abhista Infras',
+    desc: 'Chronicle of land banking: from our establishment in 2016 to 10,000+ satisfied landowners in 2026.'
   },
   '/sustainability': {
     title: 'Sustainability & Eco-Agroforestry | Abhista Infras',
@@ -50,7 +54,7 @@ const ROUTE_META = {
   },
   '/contact': {
     title: 'Contact Corporate Headquarters Madhapur | Abhista Infras',
-    desc: 'Connect with our Madhapur desk advisor or book a complimentary weekend site visit with company AC cab pickup.'
+    desc: 'Connect with our Madhapur desk advisor or book a complimentary site visit.'
   }
 };
 

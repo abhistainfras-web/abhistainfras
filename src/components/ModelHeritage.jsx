@@ -7,9 +7,9 @@ export default function ModelHeritage({ currency, onSelectProperty, onOpenViewin
   const [selectedEra, setSelectedEra] = useState('all');
 
   const timelineMilestones = [
-    { year: '2006', title: 'Anuradha Properties Inception', desc: 'Founded by Mr. M. Ramachandra Reddy with the pioneering vision of transparent plotted land ownership in Hyderabad.' },
-    { year: '2016', title: 'Birth of Abhista Infra’s', desc: 'Evolution into a full-scale infrastructure developer with a unique in-house backward integration model.' },
-    { year: '2020', title: 'Mega Farmland Expansion', desc: 'Launch of flagship 25-Acre Oak Tree Farms & 85-Acre Mirai Farms along strategic expressway corridors.' },
+    { year: '2016', title: 'Establishment of Abhista Infra’s', desc: 'Founded by Mr. M. Ramachandra Reddy with the vision of transparent plotted land ownership and backward integration.' },
+    { year: '2019', title: 'Infrastructure Backward Integration', desc: 'Acquisition of company-owned heavy machinery, civil engineering cadres, and in-house nurseries.' },
+    { year: '2022', title: 'Flagship Managed Farmlands', desc: 'Launch of signature Arrjava Farms & Oak Tree Farms along high-growth Hyderabad expressways.' },
     { year: '2026', title: 'Bespoke Luxury Portfolios', desc: 'Over 100+ masterplanned acres delivered across Hyderabad & Bengaluru with 100% clean title track record.' }
   ];
 

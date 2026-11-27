@@ -46,7 +46,7 @@ export default function MahiraEditorialStory({ onOpenViewingModal }) {
           <div className="w-20 h-[1.5px] bg-[#c9a35f]"></div>
 
           <p className="font-sans text-sm sm:text-base text-[#fbf1d3]/85 font-light leading-relaxed">
-            Founded initially as Anuradha Properties in 2006 and evolved into Abhista Infra’s in 2016, our philosophy has always remained anchored in the timeless concept of <strong>Sattva Vikasa</strong> (Harmony, Purity & Balanced Living).
+            Established in 2016 under the vision of Mr. M. Ramachandra Reddy, Abhista Infra’s philosophy has always remained anchored in the timeless concept of <strong>Sattva Vikasa</strong> (Harmony, Purity & Balanced Living).
           </p>
 
           <p className="font-sans text-sm text-[#fbf1d3]/70 font-light leading-relaxed">

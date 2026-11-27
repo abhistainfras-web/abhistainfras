@@ -71,7 +71,7 @@ export default function ProjectDetailPage({ onOpenVisitModal }) {
                 {property.tag}
               </span>
               <span className="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800">
-                {property.status === 'ongoing' ? 'Active Ongoing' : 'Delivered Benchmark'}
+                {property.status === 'ongoing' ? 'Active Ongoing' : property.status === 'upcoming' ? 'Upcoming Project' : 'Delivered Benchmark'}
               </span>
             </div>
 
@@ -291,7 +291,7 @@ export default function ProjectDetailPage({ onOpenVisitModal }) {
                   <img src="/assets/abhista/abhista-icon.png" alt="Abhista Infras" className="w-10 h-10 object-contain rounded-full bg-white p-1" />
                   <div>
                     <h3 className="text-base font-bold text-white">Inspect {property.title}</h3>
-                    <p className="text-xs text-amber-400 font-semibold">Free Company AC Cab Pickup</p>
+                    <p className="text-xs text-amber-400 font-semibold">Direct Developer Assistance</p>
                   </div>
                 </div>
 

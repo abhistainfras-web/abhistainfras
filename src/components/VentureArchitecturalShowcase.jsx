@@ -11,6 +11,8 @@ export default function VentureArchitecturalShowcase({ onSelectProperty, onOpenV
   const filteredProperties = PROPERTIES.filter((p) => {
     if (activeCategory === 'farmland') return p.category === 'farmland';
     if (activeCategory === 'residential') return p.category === 'residential';
+    if (activeCategory === 'ongoing') return p.status === 'ongoing';
+    if (activeCategory === 'upcoming') return p.status === 'upcoming';
     if (activeCategory === 'completed') return p.status === 'completed';
     return true;
   });
@@ -19,9 +21,11 @@ export default function VentureArchitecturalShowcase({ onSelectProperty, onOpenV
 
   const categories = [
     { id: 'all', label: `All 11 Ventures (${PROPERTIES.length})` },
+    { id: 'ongoing', label: 'Ongoing Projects' },
+    { id: 'upcoming', label: 'Upcoming Projects' },
+    { id: 'completed', label: 'Completed Benchmarks' },
     { id: 'farmland', label: 'Managed Farmlands' },
-    { id: 'residential', label: 'HMDA Plotted Gated' },
-    { id: 'completed', label: 'Completed Benchmarks' }
+    { id: 'residential', label: 'HMDA Plotted Gated' }
   ];
 
   return (
@@ -109,14 +113,14 @@ export default function VentureArchitecturalShowcase({ onSelectProperty, onOpenV
                           <MapPin className="w-3 h-3 text-[#b37a00]" />
                           <span>{p.location.split(',')[0]}</span>
                           <span className="text-slate-300">•</span>
-                          <span className="font-semibold text-slate-700">{p.sqYards}</span>
+                          <span className="font-semibold text-slate-700">{p.plotSize || p.sqYards}</span>
                         </div>
                       </div>
                     </div>
 
                     <div className="text-right shrink-0">
                       <span className="text-xs font-extrabold text-slate-900 block">
-                        {p.formattedPrice}
+                        {p.priceFormatted || p.formattedPrice}
                       </span>
                       <span className={`inline-flex items-center text-[10px] font-bold uppercase px-2 py-0.5 rounded-full mt-1 ${
                         p.status === 'completed'
@@ -140,7 +144,7 @@ export default function VentureArchitecturalShowcase({ onSelectProperty, onOpenV
                 <span className="text-[10px] font-bold uppercase tracking-wider text-[#FDB813]">
                   Have a specific locality in mind?
                 </span>
-                <p className="text-xs text-slate-300 mt-0.5">Filter by Patancheru, Kothur, Shamirpet, or Bengaluru</p>
+                <p className="text-xs text-slate-300 mt-0.5">Filter by Patancheru, Shamirpet, or Bengaluru</p>
               </div>
               <Link
                 to="/projects"
@@ -172,7 +176,7 @@ export default function VentureArchitecturalShowcase({ onSelectProperty, onOpenV
               <div className="text-left sm:text-right">
                 <span className="text-[10px] uppercase font-bold text-slate-400 block">Starting Investment</span>
                 <div className="text-2xl font-black text-slate-900">
-                  {activeProperty.formattedPrice}
+                  {activeProperty.priceFormatted || activeProperty.formattedPrice}
                 </div>
               </div>
             </div>
@@ -213,7 +217,7 @@ export default function VentureArchitecturalShowcase({ onSelectProperty, onOpenV
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 my-6">
               <div className="p-3 sm:p-3.5 bg-slate-50 rounded-xl border border-slate-100">
                 <span className="text-[10px] uppercase font-bold text-slate-400 block">Plot Dimensions</span>
-                <span className="font-extrabold text-slate-900 text-xs mt-0.5 block">{activeProperty.sqYards}</span>
+                <span className="font-extrabold text-slate-900 text-xs mt-0.5 block">{activeProperty.plotSize || activeProperty.sqYards}</span>
               </div>
 
               <div className="p-3 sm:p-3.5 bg-slate-50 rounded-xl border border-slate-100">
@@ -262,7 +266,7 @@ export default function VentureArchitecturalShowcase({ onSelectProperty, onOpenV
                 className="w-full sm:w-auto py-3.5 px-6 rounded-xl bg-[#FDB813] hover:bg-amber-400 text-slate-950 font-black text-xs uppercase tracking-wider transition-all shadow-md shadow-amber-500/20 flex items-center justify-center gap-2"
               >
                 <Calendar className="w-4 h-4" />
-                <span>Book Free Site Visit Cab</span>
+                <span>Book Site Visit</span>
               </button>
 
               {activeProperty.brochure && (

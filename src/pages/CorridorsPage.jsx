@@ -18,20 +18,7 @@ const CORRIDOR_DATA = [
     filterKey: 'Patancheru',
     tag: 'Highest Appreciation Corridor'
   },
-  {
-    id: 'kothur',
-    name: 'Kothur, Shadnagar & Bangalore Highway',
-    region: 'South Hyderabad Industrial Hub',
-    highways: 'Bangalore Highway NH-44 • Airport Express • RRR South Junction',
-    highlights: [
-      'Only 20-25 minutes from Rajiv Gandhi International Airport (RGIA Shamshabad).',
-      'Home to multinational giants: Amazon Data Center & Fulfillment, P&G, Johnson & Johnson.',
-      'GMR Aerospace SEZ and designated Pharma City logistic zones along NH-44.'
-    ],
-    growthRate: '+15% to 20% p.a. industrial expansion growth',
-    filterKey: 'Kothur',
-    tag: 'Industrial & Airport Corridor'
-  },
+  
   {
     id: 'shamirpet',
     name: 'Shamirpet & Medchal Biotech Valley',

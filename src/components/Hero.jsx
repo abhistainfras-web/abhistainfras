@@ -128,7 +128,7 @@ export default function Hero({
               >
                 <option value="all" className="bg-obsidian-900 text-slate-200">All Corridors</option>
                 <option value="Patancheru" className="bg-obsidian-900 text-slate-200">Patancheru / Begumpet (ORR)</option>
-                <option value="Kothur" className="bg-obsidian-900 text-slate-200">Kothur & Shadnagar (NH-44)</option>
+                
                 <option value="Shamirpet" className="bg-obsidian-900 text-slate-200">Shamirpet (Biotech Hub)</option>
                 <option value="Shabad" className="bg-obsidian-900 text-slate-200">Chegur / Shabad (NH-44)</option>
                 <option value="Bengaluru" className="bg-obsidian-900 text-slate-200">Bengaluru (Jigani & Kanakapura)</option>

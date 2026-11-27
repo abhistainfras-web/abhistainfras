@@ -85,7 +85,7 @@ export default function BrandFooter({ onOpenVisitModal }) {
             </div>
 
             <p className="text-xs text-slate-400 leading-relaxed">
-              18+ years of excellence in gated layouts, luxury villas, and organic farm lands across Hyderabad and Bengaluru. Clear titles, Vedic Vaastu compliance, and complete backward integration.
+              Excellence in gated layouts, luxury villas, and organic farm lands across Hyderabad and Bengaluru. Clear titles, Vedic Vaastu compliance, and complete backward integration.
             </p>
 
             <div className="space-y-2.5 pt-2 text-xs text-slate-300">
@@ -193,7 +193,7 @@ export default function BrandFooter({ onOpenVisitModal }) {
                 <Link to="/projects" className="hover:text-white transition-colors">All 11 Ventures</Link>
               </li>
               <li>
-                <Link to="/about" className="hover:text-white transition-colors">Our Legacy (2006)</Link>
+                <Link to="/about" className="hover:text-white transition-colors">Our Legacy (Since 2016)</Link>
               </li>
               <li>
                 <Link to="/corridors" className="hover:text-white transition-colors">Growth Corridors</Link>
@@ -213,7 +213,7 @@ export default function BrandFooter({ onOpenVisitModal }) {
               Direct Contact
             </h4>
             <p className="text-xs text-slate-400 leading-relaxed">
-              Plan your weekend layout inspection with company transport pickup and return from anywhere in Hyderabad.
+              Plan your weekend layout inspection with direct developer assistance from our Madhapur HQ.
             </p>
 
             <button

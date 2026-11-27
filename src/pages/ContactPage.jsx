@@ -47,7 +47,7 @@ export default function ContactPage({ onOpenVisitModal }) {
               Corporate Headquarters & Investor Desk
             </h1>
             <p className="text-base sm:text-lg text-slate-600 mt-3 leading-relaxed">
-              Visit our Madhapur head office or connect directly with our senior land portfolio directors. Free weekend site tours with company cab transportation available.
+              Visit our Madhapur head office or connect directly with our senior land portfolio directors. Free weekend site visits available.
             </p>
           </div>
         </div>

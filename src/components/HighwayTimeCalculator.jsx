@@ -318,7 +318,7 @@ const COMMUTE_MATRIX = {
       distance: '25-38 km',
       highway: 'Peripheral Ring Road & Airport Expressway',
       trafficBadge: 'Metro & Ring Road',
-      highlight: 'Over 18 years of delivered plotted landmarks in Karnataka'
+      highlight: 'Delivered plotted benchmarks across Karnataka'
     }
   ]
 };
@@ -394,7 +394,7 @@ export default function HighwayTimeCalculator({ onOpenVisitModal }) {
           <div className="text-xs text-slate-400 sm:text-right">
             <span>Calculated via Nehru ORR, NH-44 & Arterial Highways</span>
             <span className="block text-emerald-400 font-semibold text-[11px] mt-0.5">
-              Complimentary Site Visit Cab Available on Weekends
+              Complimentary Site Visits Available on Weekends
             </span>
           </div>
         </div>
@@ -453,7 +453,7 @@ export default function HighwayTimeCalculator({ onOpenVisitModal }) {
                   className="flex-1 py-2.5 px-4 rounded-xl bg-slate-800 hover:bg-[#FDB813] hover:text-slate-950 text-white font-bold text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-1.5"
                 >
                   <Car className="w-3.5 h-3.5" />
-                  <span>Book Free AC Cab</span>
+                  <span>Book Site Visit</span>
                 </button>
               </div>
 
@@ -465,7 +465,7 @@ export default function HighwayTimeCalculator({ onOpenVisitModal }) {
         <div className="mt-12 text-center text-xs text-slate-400 flex flex-col sm:flex-row items-center justify-center gap-2">
           <ShieldCheck className="w-4 h-4 text-[#FDB813]" />
           <span>
-            Abhista provides chauffeured luxury AC cab pick-up and drop from your doorstep for all family site visits.
+            Abhista provides guided layout inspections from our Madhapur HQ for all family site visits.
           </span>
           <a href="tel:+917075528334" className="text-[#FDB813] font-bold hover:underline">
             Call +91 70755 28334 to Book

@@ -16,28 +16,10 @@ const CORRIDORS = [
       'Upcoming Regional Ring Road (RRR) interchange'
     ],
     ventures: [
-      { name: 'Arrjava Farms', id: 'abhista-01', type: 'Managed Farmland', size: '200-605 Sq.Yds' },
-      { name: 'Mirai Farms', id: 'abhista-04', type: 'Organic Agro Estate', size: '250-605 Sq.Yds' }
+      { name: 'Arrjava Farms', id: 'abhista-01', type: 'Managed Farmland', size: '151.5-605 Sq.Yds' },
+      { name: 'Mirai Farms', id: 'abhista-04', type: 'Upcoming Agro Living', size: '250-605 Sq.Yds' }
     ],
     appreciationRate: '16.8% CAGR over 5 Years'
-  },
-  {
-    id: 'south',
-    name: 'South Hyderabad (Kothur / NH-44 Highway)',
-    tag: 'Airport SEZ & Industrial Powerhouse',
-    driveTime: '18-30 Mins from RGIA Shamshabad Airport',
-    expressway: 'NH-44 Hyderabad-Bengaluru National Highway',
-    catalysts: [
-      'GMR Hyderabad Aerotropolis & Aerospace Park',
-      'Amazon Mega Fulfillment Centers & Data Center Belt',
-      'Symbiosis International University & Special Economic Zones',
-      'Proximity to upcoming Pharma City & P&G / Johnson & Johnson Hubs'
-    ],
-    ventures: [
-      { name: 'Orchid Bloom', id: 'abhista-02', type: 'HMDA Plotted Community', size: '150-300 Sq.Yds' },
-      { name: 'Florance', id: 'abhista-09', type: 'Gated Villa Layout', size: '165-250 Sq.Yds' }
-    ],
-    appreciationRate: '15.2% CAGR over 5 Years'
   },
   {
     id: 'north',
@@ -52,7 +34,7 @@ const CORRIDORS = [
       'Fast connectivity to Secunderabad railway terminal'
     ],
     ventures: [
-      { name: 'Oak Tree Farms', id: 'abhista-03', type: 'Eco Agroforestry Farmland', size: '300-1,210 Sq.Yds' }
+      { name: 'Oak Tree Farms', id: 'abhista-03', type: 'Eco Agroforestry Farmland', size: '303 Sq.Yds' }
     ],
     appreciationRate: '13.8% CAGR over 5 Years'
   },
@@ -82,11 +64,12 @@ const CORRIDORS = [
     catalysts: [
       'Direct access to Electronic City Tech Corridors & Infosys/Wipro',
       'Metro Phase expansion along South Bengaluru',
-      '18+ years of delivered plotted benchmarks by Abhista group',
+      'Delivered benchmarks and high-appreciation plotted land',
       'High rental and capital appreciation dynamics'
     ],
     ventures: [
-      { name: 'Abhista Serene', id: 'abhista-05', type: 'Plotted Community', size: '150-300 Sq.Yds' }
+      { name: 'Serene Villas', id: 'abhista-05', type: 'Upcoming Luxury Villas', size: '200 Sq.Yds' },
+      { name: 'Polam', id: 'abhista-06', type: 'Upcoming Organic Farmlands', size: '200 Sq.Yds' }
     ],
     appreciationRate: '14.1% CAGR over 5 Years'
   }
@@ -216,7 +199,7 @@ export default function InteractiveCorridorMap({ onOpenVisitModal }) {
                 className="w-full mt-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-md"
               >
                 <Car className="w-4 h-4" />
-                <span>Book Free AC Cab to this Corridor</span>
+                <span>Book Site Visit</span>
               </button>
             </div>
 

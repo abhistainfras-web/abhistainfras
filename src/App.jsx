@@ -8,6 +8,7 @@ import ProjectsPage from './pages/ProjectsPage';
 import ProjectDetailPage from './pages/ProjectDetailPage';
 import OngoingProjectsPage from './pages/OngoingProjectsPage';
 import CompletedProjectsPage from './pages/CompletedProjectsPage';
+import UpcomingProjectsPage from './pages/UpcomingProjectsPage';
 import AboutPage from './pages/AboutPage';
 import HistoryPage from './pages/HistoryPage';
 import CareersPage from './pages/CareersPage';

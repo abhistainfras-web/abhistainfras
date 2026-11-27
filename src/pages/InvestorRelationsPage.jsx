@@ -27,7 +27,7 @@ export default function InvestorRelationsPage({ onOpenVisitModal }) {
               Investor Relations & Corporate Governance
             </h1>
             <p className="text-sm sm:text-base text-slate-300 mt-3 leading-relaxed">
-              Mr. M. Ramachandra Reddy founded Anuradha Properties in 2006 with the vision of transforming the way people perceive quality. Today, ABHISTA is the most trusted Real Estate brand in Hyderabad and the only backward integrated real estate player in the country.
+              Mr. M. Ramachandra Reddy established Abhista Infras in 2016 with the vision of transforming the way people perceive quality. Today, ABHISTA is the most trusted Real Estate brand in Hyderabad and the only backward integrated real estate player in the country.
             </p>
           </div>
         </div>
@@ -79,13 +79,13 @@ export default function InvestorRelationsPage({ onOpenVisitModal }) {
                 Mr. M. Ramachandra Reddy
               </h2>
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-                "Our guiding philosophy since 2006 has remained unwavering: land ownership is a sacred trust. By integrating legal due diligence, company-owned earthmoving infrastructure, and deep agricultural stewardship, Abhista Infra protects our investors’ capital and delivers genuine generational peace of mind."
+                "Our guiding philosophy since 2016 has remained unwavering: land ownership is a sacred trust. By integrating legal due diligence, company-owned earthmoving infrastructure, and deep agricultural stewardship, Abhista Infra protects our investors’ capital and delivers genuine generational peace of mind."
               </p>
 
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-4 border-t border-slate-800 text-xs">
                 <div>
                   <span className="text-slate-400 block font-medium">Inception Year</span>
-                  <span className="text-base font-extrabold text-white mt-0.5 block">2006 (Anuradha)</span>
+                  <span className="text-base font-extrabold text-white mt-0.5 block">2016 (Abhista)</span>
                 </div>
                 <div>
                   <span className="text-slate-400 block font-medium">Core Commitment</span>

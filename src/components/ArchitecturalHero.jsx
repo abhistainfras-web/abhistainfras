@@ -13,21 +13,9 @@ const FEATURED_CORRIDORS = [
     location: 'Begumpet, Patancheru',
     image: '/assets/abhista/arrjava-banner.jpg',
     tagline: '30-Acre Managed Farmland Retreat',
-    plotSizes: '200 to 605 Sq. Yds',
-    price: 'From ₹29 Lakhs',
+    plotSizes: '151.5 to 605 Sq. Yds',
+    price: '₹11,999 / Sq. Yd',
     highlights: ['22 Mins from Neopolis / Financial District', '40-Ft & 33-Ft BT Blacktop Roads', 'Teak & Sandalwood Avenue Plantation']
-  },
-  {
-    id: 'south',
-    corridorName: 'Kothur / NH-44 Highway',
-    ventureId: 'abhista-02',
-    name: 'Orchid Bloom',
-    location: 'JP Darga Road, Kothur',
-    image: '/assets/abhista/projects/2.jpg',
-    tagline: 'HMDA-Approved Gated Plotted Community',
-    plotSizes: '150 to 300 Sq. Yds',
-    price: 'From ₹28.5 Lakhs',
-    highlights: ['18 Mins to Rajiv Gandhi International Airport', 'Underground Drainage & Electricity Cabling', 'Bank Loan Approved & Spot Registration']
   },
   {
     id: 'north',
@@ -37,8 +25,8 @@ const FEATURED_CORRIDORS = [
     location: 'Muduchinthalapally, Shamirpet',
     image: '/assets/abhista/projects/3.jpg',
     tagline: 'Lush Organic Farmland Sanctuary',
-    plotSizes: '300 to 1,210 Sq. Yds',
-    price: 'From ₹37.5 Lakhs',
+    plotSizes: '303 Sq. Yds',
+    price: 'From ₹36 Lakhs',
     highlights: ['Minutes from Genome Valley Biotech Corridor', 'Automated Solar Drip Irrigation Network', '100% Tax-Free Agricultural Income (Sec 10(1))']
   },
   {
@@ -72,9 +60,9 @@ export default function ArchitecturalHero({ onOpenVisitModal }) {
         <div className="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-slate-800 text-xs">
           <div className="flex items-center gap-2.5 text-slate-300">
             <span className="w-2 h-2 rounded-full bg-[#FDB813]" />
-            <span className="font-extrabold text-[#FDB813] uppercase tracking-wider">Since 2006</span>
+            <span className="font-extrabold text-[#FDB813] uppercase tracking-wider">Established 2016</span>
             <span className="text-slate-600">|</span>
-            <span className="font-medium">18+ Years of Trust Across Hyderabad & Bengaluru</span>
+            <span className="font-medium">Direct Developer Stewardship Across Hyderabad & Bengaluru</span>
           </div>
 
           <div className="hidden md:flex items-center gap-6 text-slate-400 font-medium">
@@ -108,7 +96,7 @@ export default function ArchitecturalHero({ onOpenVisitModal }) {
                 <span className="text-[#FDB813]">Highest-Growth Corridors.</span>
               </h1>
               <p className="text-sm sm:text-base lg:text-lg text-slate-300 font-normal leading-relaxed max-w-2xl animate-fade-in-up" style={{animationDelay:'160ms'}}>
-                Masterplanned organic farmlands and HMDA-approved gated communities along the Outer Ring Road (ORR) and National Highway 44. Complete legal transparency, company-owned construction machinery, and lifelong asset management.
+                Masterplanned organic farmlands and HMDA-approved gated communities along the Outer Ring Road (ORR) and Strategic Expressways. Complete legal transparency, company-owned construction machinery, and lifelong asset management.
               </p>
             </div>
 
@@ -147,7 +135,7 @@ export default function ArchitecturalHero({ onOpenVisitModal }) {
                 })}
                 className="w-full sm:w-auto px-6 sm:px-7 py-3.5 rounded-xl bg-[#FDB813] hover:bg-amber-400 text-slate-950 font-black text-xs uppercase tracking-wider transition-all shadow-lg shadow-amber-500/20 flex items-center justify-center gap-2"
               >
-                <span>Book Free AC Cab Site Visit</span>
+                <span>Book Site Visit</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
 
@@ -164,9 +152,9 @@ export default function ArchitecturalHero({ onOpenVisitModal }) {
             <div className="pt-6 border-t border-slate-800 grid grid-cols-2 sm:grid-cols-4 gap-4 animate-fade-in-up" style={{animationDelay:'360ms'}}>
               <div>
                 <span className="text-2xl sm:text-3xl font-black text-white block">
-                  <AnimatedCounter end={18} start={0} suffix="+" duration={1600} />
+                  <AnimatedCounter end={10} start={0} suffix="+" duration={1600} />
                 </span>
-                <span className="text-xs text-slate-400 font-medium">Years Established</span>
+                <span className="text-xs text-slate-400 font-medium">Years of Abhista Infras</span>
               </div>
               <div>
                 <span className="text-2xl sm:text-3xl font-black text-[#FDB813] block">

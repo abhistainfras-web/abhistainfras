@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { COMPANY_INFO } from '../data/properties';
-import { Phone, ChevronDown, Calendar, Building2, Trees, ShieldCheck, Calculator, Users, Clock, Menu, X, TrendingUp, MapPin, SlidersHorizontal, Instagram, Facebook, Linkedin } from 'lucide-react';
+import { Phone, ChevronDown, Calendar, Building2, Trees, ShieldCheck, Calculator, Users, Clock, Menu, X, TrendingUp, MapPin, SlidersHorizontal, Instagram, Facebook, Linkedin, Sparkles } from 'lucide-react';
 
 export default function BrandNavbar({ onOpenVisitModal }) {
   const [scrolled, setScrolled] = useState(false);
@@ -125,7 +125,7 @@ export default function BrandNavbar({ onOpenVisitModal }) {
                     </div>
                     <div>
                       <div className="text-xs font-bold text-slate-900 group-hover:text-[#b37a00]">Our History & Milestones</div>
-                      <p className="text-[11px] text-slate-500 leading-tight mt-0.5">From Anuradha 2006 to 2026</p>
+                      <p className="text-[11px] text-slate-500 leading-tight mt-0.5">Milestones Since 2016</p>
                     </div>
                   </NavLink>
 
@@ -187,7 +187,20 @@ export default function BrandNavbar({ onOpenVisitModal }) {
                     </div>
                     <div>
                       <div className="text-xs font-bold text-slate-900 group-hover:text-[#b37a00]">Ongoing Projects</div>
-                      <p className="text-[11px] text-slate-500 leading-tight mt-0.5">Arrjava, Orchid Bloom, Oak Tree, Mirai</p>
+                      <p className="text-[11px] text-slate-500 leading-tight mt-0.5">Arrjava Farms &amp; Oak Tree Farms</p>
+                    </div>
+                  </NavLink>
+
+                  <NavLink
+                    to="/upcoming-projects"
+                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 group-hover:bg-[#FDB813] group-hover:text-slate-950 transition-colors">
+                      <Sparkles className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <div className="text-xs font-bold text-slate-900 group-hover:text-[#b37a00]">Upcoming Projects</div>
+                      <p className="text-[11px] text-slate-500 leading-tight mt-0.5">Serene Villas, Polam &amp; Mirai</p>
                     </div>
                   </NavLink>
 
@@ -200,7 +213,7 @@ export default function BrandNavbar({ onOpenVisitModal }) {
                     </div>
                     <div>
                       <div className="text-xs font-bold text-slate-900 group-hover:text-[#b37a00]">Completed Benchmarks</div>
-                      <p className="text-[11px] text-slate-500 leading-tight mt-0.5">Delivered landmarks in Hyd & Bengaluru</p>
+                      <p className="text-[11px] text-slate-500 leading-tight mt-0.5">Orchid Bloom &amp; Delivered Landmarks</p>
                     </div>
                   </NavLink>
                 </div>
@@ -374,7 +387,7 @@ export default function BrandNavbar({ onOpenVisitModal }) {
                   About Abhista & Leadership
                 </NavLink>
                 <NavLink to="/history" onClick={() => setMobileMenuOpen(false)} className={({ isActive }) => `flex items-center min-h-[40px] py-1.5 px-2 text-xs font-semibold rounded-lg transition-colors ${isActive ? 'text-[#b37a00]' : 'text-slate-700 hover:text-[#b37a00]'}`}>
-                  Our History & Achievements (2006 – 2026)
+                  Our History & Achievements (Since 2016)
                 </NavLink>
                 <NavLink to="/sustainability" onClick={() => setMobileMenuOpen(false)} className={({ isActive }) => `flex items-center min-h-[40px] py-1.5 px-2 text-xs font-semibold rounded-lg transition-colors ${isActive ? 'text-[#b37a00]' : 'text-slate-700 hover:text-[#b37a00]'}`}>
                   Sustainability & Agroecology
@@ -399,7 +412,10 @@ export default function BrandNavbar({ onOpenVisitModal }) {
                   All 11 Flagship Ventures
                 </NavLink>
                 <NavLink to="/ongoing-projects" onClick={() => setMobileMenuOpen(false)} className={({ isActive }) => `flex items-center min-h-[40px] py-1.5 px-2 text-xs font-semibold rounded-lg transition-colors ${isActive ? 'text-[#b37a00]' : 'text-slate-700 hover:text-[#b37a00]'}`}>
-                  Ongoing Projects (Arrjava, Orchid, Oak Tree, Mirai)
+                  Ongoing Projects (Arrjava Farms, Oak Tree Farms)
+                </NavLink>
+                <NavLink to="/upcoming-projects" onClick={() => setMobileMenuOpen(false)} className={({ isActive }) => `flex items-center min-h-[40px] py-1.5 px-2 text-xs font-semibold rounded-lg transition-colors ${isActive ? 'text-[#b37a00]' : 'text-slate-700 hover:text-[#b37a00]'}`}>
+                  Upcoming Projects (Serene Villas, Polam, Mirai)
                 </NavLink>
                 <NavLink to="/completed-projects" onClick={() => setMobileMenuOpen(false)} className={({ isActive }) => `flex items-center min-h-[40px] py-1.5 px-2 text-xs font-semibold rounded-lg transition-colors ${isActive ? 'text-[#b37a00]' : 'text-slate-700 hover:text-[#b37a00]'}`}>
                   Completed Benchmarks (Hyd & Bengaluru)

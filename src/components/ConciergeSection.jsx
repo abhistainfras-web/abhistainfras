@@ -75,7 +75,7 @@ export default function ConciergeSection({ onOpenViewingModal }) {
                 onClick={() => onOpenViewingModal(null)}
                 className="px-8 py-4 rounded-xl gold-gradient-bg text-obsidian-950 font-semibold text-xs uppercase tracking-widest flex items-center justify-center gap-2 hover:scale-[1.03] transition-all shadow-xl shadow-gold-500/20 whitespace-nowrap"
               >
-                <span>Book Chauffeured Site Visit</span>
+                <span>Book Site Visit</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
             </div>

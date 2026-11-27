@@ -32,7 +32,7 @@ const PILLARS = [
     subtitle: 'Clear Titles & Long-Term Trust',
     icon: ShieldCheck,
     desc: 'Transparency and credibility are key to our success. We maintain open communication throughout the entire journey, building relationships that stand the test of time.',
-    stat: '18+ Years Clear Track'
+    stat: 'Decade of Clear Track'
   },
   {
     num: '05',
@@ -80,7 +80,7 @@ export default function ArchitecturalPillars() {
           <div className="lg:text-right shrink-0">
             <span className="text-xs font-bold uppercase tracking-wider text-slate-400 block">Established Benchmark</span>
             <div className="text-xl sm:text-2xl font-black text-[#FDB813] mt-0.5">
-              Decade of Trust Since 2006
+              Decade of Trust Since 2016
             </div>
           </div>
         </div>

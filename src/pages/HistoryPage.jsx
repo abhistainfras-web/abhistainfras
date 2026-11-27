@@ -7,28 +7,10 @@ import AnimatedCounter from '../components/AnimatedCounter';
 
 const CHRONOLOGY = [
   {
-    year: '2006',
-    era: 'The Foundation Era',
-    title: 'Anuradha Properties Inception',
-    founderQuote: '"In 2006, land buying in Hyderabad lacked legal transparency. We made a sacred vow: every single square yard must carry an undisputed 30-year certified title search before taking a single rupee."',
-    milestone: 'Zero-litigation plotted development model established in Hyderabad.',
-    highlight: '100% Spot Registration Pioneer',
-    tag: 'Legal Foundation'
-  },
-  {
-    year: '2012',
-    era: 'The Infrastructure Foresight',
-    title: 'Early Outer Ring Road (ORR) Land Banking',
-    founderQuote: '"We foresaw how the 158-km Nehru Outer Ring Road would redefine Hyderabad’s economic geography. We secured prime land banks along Exit 3 (Patancheru) and Exit 16 (Kothur)."',
-    milestone: 'Acquisition of strategic greenfield parcels adjacent to upcoming expressway junctions.',
-    highlight: 'Strategic Location Foresight',
-    tag: 'Corridor Expansion'
-  },
-  {
     year: '2016',
-    era: 'The Backward Integration Revolution',
+    era: 'The Backward Integration Inception',
     title: 'Abhista Infra Developers Incorporation',
-    founderQuote: '"To eradicate contractor delays and shoddy blacktop roads, we bought our own fleet of earthmovers, rollers, and paving machinery. Complete backward integration became our hallmark."',
+    founderQuote: '"To eradicate contractor delays and shoddy blacktop roads, we incorporated Abhista Infra with our own fleet of earthmovers, rollers, and paving machinery. Complete backward integration became our hallmark."',
     milestone: 'Formal incorporation of Abhista Infra Developers with in-house machinery and survey cadre.',
     highlight: 'Company-Owned Equipment Fleet',
     tag: 'Operational Independence'
@@ -38,8 +20,8 @@ const CHRONOLOGY = [
     era: 'Interstate Footprint',
     title: 'Bengaluru Southern Corridor Landmark Deliveries',
     founderQuote: '"Expanding to Bengaluru proved our title audit standard was universally trusted by tech leaders, NRIs, and institutional investors seeking long-term wealth compounding."',
-    milestone: 'Completion of 7 landmark plotted communities across Whitefield, Electronic City, and South Bengaluru.',
-    highlight: '7 Landmark Karnataka Projects Delivered',
+    milestone: 'Completion of landmark plotted communities across South Bengaluru.',
+    highlight: 'Landmark Karnataka Projects Delivered',
     tag: 'Bengaluru Footprint'
   },
   {
@@ -66,7 +48,7 @@ const WHY_INVEST_PILLARS = [
   {
     num: '01',
     title: 'A Specialist in Hyderabad Real Estate',
-    desc: 'Abhista Infra is the trusted partner guiding investors through Hyderabad’s intricate land markets. With deep regional mastery and 18+ years of revenue record expertise, every acquisition is guaranteed to be legally unassailable and highly lucrative.'
+    desc: 'Abhista Infra is the trusted partner guiding investors through Hyderabad’s intricate land markets. With deep regional mastery and certified revenue record expertise, every acquisition is guaranteed to be legally unassailable and highly lucrative.'
   },
   {
     num: '02',
@@ -116,7 +98,7 @@ export default function HistoryPage({ onOpenVisitModal }) {
 
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FDB813]/10 border border-[#FDB813]/30 text-[#FDB813] text-xs font-black uppercase tracking-wider">
             <Clock className="w-3.5 h-3.5" />
-            <span>18-Year Living Legacy (2006 – 2026)</span>
+            <span>A Decade of Excellence (Since 2016)</span>
           </div>
 
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight">
@@ -124,16 +106,16 @@ export default function HistoryPage({ onOpenVisitModal }) {
           </h1>
 
           <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            From Anuradha Properties in 2006 to Abhista Infra today—explore how visionary leadership, company-owned infrastructure, and an unassailable legal audit standard created South India’s most trusted land bank.
+            From our incorporation in 2016 to Abhista Infra today—explore how visionary leadership, company-owned infrastructure, and an unassailable legal audit standard created South India’s most trusted land bank.
           </p>
 
           {/* Key Quick Counters */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-4xl mx-auto pt-8 border-t border-slate-800/80">
             <div className="p-3 bg-slate-900/80 rounded-2xl border border-slate-800">
               <span className="text-2xl sm:text-3xl font-black text-white block">
-                <AnimatedCounter end={2006} start={1990} duration={1600} useIndianFormat={false} />
+                <AnimatedCounter end={2016} start={2000} duration={1600} useIndianFormat={false} />
               </span>
-              <span className="text-[10px] text-slate-400 uppercase font-bold tracking-wider">Inception Year</span>
+              <span className="text-[10px] text-slate-400 uppercase font-bold tracking-wider">Established Year</span>
             </div>
             <div className="p-3 bg-slate-900/80 rounded-2xl border border-slate-800">
               <span className="text-2xl sm:text-3xl font-black text-[#FDB813] block">
@@ -430,7 +412,7 @@ export default function HistoryPage({ onOpenVisitModal }) {
               Ready to Secure Your Generational Land?
             </h3>
             <p className="text-xs sm:text-sm text-slate-300 mt-1 max-w-xl">
-              Schedule a complimentary site visit with luxury AC cab pickup from anywhere in Hyderabad with zero obligation.
+              Schedule a complimentary site visit with complimentary site visit pickup with zero obligation.
             </p>
           </div>
 
