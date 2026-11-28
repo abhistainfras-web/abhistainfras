@@ -9,9 +9,9 @@ const CHRONOLOGY = [
   {
     year: '2016',
     era: 'The Backward Integration Inception',
-    title: 'Abhista Infra Developers Incorporation',
+    title: 'Abhista Infras Foundation',
     founderQuote: '"To eradicate contractor delays and shoddy blacktop roads, we incorporated Abhista Infra with our own fleet of earthmovers, rollers, and paving machinery. Complete backward integration became our hallmark."',
-    milestone: 'Formal incorporation of Abhista Infra Developers with in-house machinery and survey cadre.',
+    milestone: 'Formal establishment of Abhista Infras with in-house machinery and survey cadre.',
     highlight: 'Company-Owned Equipment Fleet',
     tag: 'Operational Independence'
   },
@@ -29,7 +29,7 @@ const CHRONOLOGY = [
     era: 'The Agro-Wealth Innovation',
     title: 'Managed Timber & Sustainable Farmland Retreats',
     founderQuote: '"We merged weekend countryside sanctuary with commercial timber cultivation—planting teak, sandalwood, and organic fruit groves with 100% tax-free Section 10(1) cash flows."',
-    milestone: 'Launch of Arrjava Farms, Oak Tree Farms, and Mirai Farms with solar automated drip networks.',
+    milestone: 'Launch of Arrjava Farms and Oak Tree Farms with solar automated drip networks.',
     highlight: 'Dual-Wealth Agroforestry Model',
     tag: 'Ecological Prosperity'
   },
@@ -37,9 +37,9 @@ const CHRONOLOGY = [
     year: '2026',
     era: 'The Sovereign Land Benchmark',
     title: 'Decade of Trust & 1,200+ Acres Delivered',
-    founderQuote: '"Today, over 10,000 delighted landowners hold clear registered deeds with Abhista Infra. We remain dedicated to building relationships that endure for generations."',
+    founderQuote: '"Today, over 3,271 delighted landowners hold clear registered deeds with Abhista Infras. We remain dedicated to building relationships that endure for generations."',
     milestone: '11 Active Master Ventures, 25+ Completed Developments, and 1,200+ Masterplanned Acres.',
-    highlight: '10,000+ Landowners Served',
+    highlight: '3,271+ Satisfied Land Owners Served',
     tag: 'Enduring Trust'
   }
 ];
@@ -106,7 +106,7 @@ export default function HistoryPage({ onOpenVisitModal }) {
           </h1>
 
           <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            From our incorporation in 2016 to Abhista Infra today—explore how visionary leadership, company-owned infrastructure, and an unassailable legal audit standard created South India’s most trusted land bank.
+            From our establishment in 2016 to Abhista Infra today—explore how visionary leadership, company-owned infrastructure, and an unassailable legal audit standard created South India’s most trusted land bank.
           </p>
 
           {/* Key Quick Counters */}
@@ -119,9 +119,9 @@ export default function HistoryPage({ onOpenVisitModal }) {
             </div>
             <div className="p-3 bg-slate-900/80 rounded-2xl border border-slate-800">
               <span className="text-2xl sm:text-3xl font-black text-[#FDB813] block">
-                <AnimatedCounter end={1200} start={0} suffix="+" duration={1800} />
+                <AnimatedCounter end={300} start={0} suffix="+" duration={1800} />
               </span>
-              <span className="text-[10px] text-slate-400 uppercase font-bold tracking-wider">Acres Masterplanned</span>
+              <span className="text-[10px] text-slate-400 uppercase font-bold tracking-wider">300+ Acres Developed</span>
             </div>
             <div className="p-3 bg-slate-900/80 rounded-2xl border border-slate-800">
               <span className="text-2xl sm:text-3xl font-black text-white block">
@@ -131,9 +131,9 @@ export default function HistoryPage({ onOpenVisitModal }) {
             </div>
             <div className="p-3 bg-slate-900/80 rounded-2xl border border-slate-800">
               <span className="text-2xl sm:text-3xl font-black text-emerald-400 block">
-                <AnimatedCounter end={10000} start={0} suffix="+" duration={2000} />
+                <AnimatedCounter end={3271} start={0} suffix="+" duration={2000} />
               </span>
-              <span className="text-[10px] text-slate-400 uppercase font-bold tracking-wider">Happy Landowners</span>
+              <span className="text-[10px] text-slate-400 uppercase font-bold tracking-wider">3271+ Satisfied Land Owners</span>
             </div>
           </div>
 
@@ -354,7 +354,7 @@ export default function HistoryPage({ onOpenVisitModal }) {
         </div>
       </section>
 
-      {/* 4. The 6 Major "Why Invest in Abhista Infra's?" Pillars (From history.php) */}
+      {/* 4. The 6 Major "Why Invest in Abhista Infras?" Pillars (From history.php) */}
       <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <div className="text-center max-w-3xl mx-auto mb-14">
@@ -363,7 +363,7 @@ export default function HistoryPage({ onOpenVisitModal }) {
             <span>The Deciding Edge</span>
           </div>
           <h2 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight">
-            Why INVEST in Abhista Infra’s?
+            Why INVEST in Abhista Infras?
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 mt-2">
             The core tenets that have guided our operations since 2006, ensuring each investor achieves lasting financial security.
@@ -406,7 +406,7 @@ export default function HistoryPage({ onOpenVisitModal }) {
         <div className="bg-gradient-to-r from-slate-900 via-slate-950 to-slate-900 text-white rounded-3xl p-8 sm:p-12 border border-slate-800 shadow-2xl flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div>
             <span className="text-xs font-black uppercase tracking-widest text-[#FDB813] block">
-              Join 10,000+ Delighted Landowners
+              Join 3,271+ Delighted Landowners
             </span>
             <h3 className="text-2xl sm:text-3xl font-black text-white mt-1">
               Ready to Secure Your Generational Land?

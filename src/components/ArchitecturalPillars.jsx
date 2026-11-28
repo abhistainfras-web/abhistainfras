@@ -73,7 +73,7 @@ export default function ArchitecturalPillars() {
               Bridging Tradition and Innovation.
             </h2>
             <p className="text-sm sm:text-base text-slate-400 mt-3 leading-relaxed">
-              At Abhista Infra's, each project is more than just land development—it is an enduring sanctuary designed to yield compounding generational prosperity.
+              At Abhista Infras, each project is more than just land development—it is an enduring sanctuary designed to yield compounding generational prosperity.
             </p>
           </div>
 

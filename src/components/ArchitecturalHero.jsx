@@ -30,16 +30,16 @@ const FEATURED_CORRIDORS = [
     highlights: ['Minutes from Genome Valley Biotech Corridor', 'Automated Solar Drip Irrigation Network', '100% Tax-Free Agricultural Income (Sec 10(1))']
   },
   {
-    id: 'southwest',
-    corridorName: 'Shabad / Chevella Corridor',
-    ventureId: 'abhista-07',
-    name: 'Radha Farms',
-    location: 'Madhur Village, Shabad Mandal',
-    image: '/assets/abhista/projects/radha-farms.png',
-    tagline: '14-Acre Fertile Agricultural Estate',
-    plotSizes: '267 to 600 Sq. Yds',
-    price: 'From ₹28 Lakhs',
-    highlights: ['Rich Black Soil Organic Farmland', 'Certified 30-Year Revenue Title Search', 'Peaceful Countryside Living near Upcoming RRR']
+    id: 'bengaluru',
+    corridorName: 'Bengaluru / South Extension',
+    ventureId: 'abhista-06',
+    name: 'Polam & Serene Villas',
+    location: 'South Bengaluru Corridor',
+    image: '/assets/abhista/projects/polam.png',
+    tagline: 'High-Elevation Organic Farmland & Villa Sanctuary',
+    plotSizes: '200 to 500 Sq. Yds',
+    price: 'Starting at ₹45 Lakhs',
+    highlights: ['Upcoming Gated Farmland & Luxury Villa Enclaves', 'Abundant Sweet Ground Water & Native Orchards', 'Direct Transit to Bengaluru IT & Aerospace Nodes']
   }
 ];
 
@@ -60,7 +60,7 @@ export default function ArchitecturalHero({ onOpenVisitModal }) {
         <div className="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-slate-800 text-xs">
           <div className="flex items-center gap-2.5 text-slate-300">
             <span className="w-2 h-2 rounded-full bg-[#FDB813]" />
-            <span className="font-extrabold text-[#FDB813] uppercase tracking-wider">Established 2016</span>
+            <span className="font-extrabold text-[#FDB813] uppercase tracking-wider">Abhista Infras • 6+ Years Journey</span>
             <span className="text-slate-600">|</span>
             <span className="font-medium">Direct Developer Stewardship Across Hyderabad & Bengaluru</span>
           </div>
@@ -149,30 +149,24 @@ export default function ArchitecturalHero({ onOpenVisitModal }) {
             </div>
 
             {/* Real Estate Statistics HUD */}
-            <div className="pt-6 border-t border-slate-800 grid grid-cols-2 sm:grid-cols-4 gap-4 animate-fade-in-up" style={{animationDelay:'360ms'}}>
-              <div>
-                <span className="text-2xl sm:text-3xl font-black text-white block">
-                  <AnimatedCounter end={10} start={0} suffix="+" duration={1600} />
-                </span>
-                <span className="text-xs text-slate-400 font-medium">Years of Abhista Infras</span>
-              </div>
+            <div className="pt-6 border-t border-slate-800 grid grid-cols-3 gap-4 sm:gap-8 animate-fade-in-up" style={{animationDelay:'360ms'}}>
               <div>
                 <span className="text-2xl sm:text-3xl font-black text-[#FDB813] block">
-                  <AnimatedCounter end={11} start={0} duration={1400} />
+                  <AnimatedCounter end={6} start={0} suffix="+" duration={1400} />
                 </span>
-                <span className="text-xs text-slate-400 font-medium">Active Master Ventures</span>
+                <span className="text-xs text-slate-400 font-medium">6+ Years Journey</span>
               </div>
               <div>
                 <span className="text-2xl sm:text-3xl font-black text-white block">
-                  <AnimatedCounter end={1200} start={0} suffix="+" duration={1800} />
+                  <AnimatedCounter end={300} start={0} suffix="+" duration={1800} />
                 </span>
-                <span className="text-xs text-slate-400 font-medium">Acres Developed</span>
+                <span className="text-xs text-slate-400 font-medium">300+ Acres Developed</span>
               </div>
               <div>
                 <span className="text-2xl sm:text-3xl font-black text-emerald-400 block">
-                  <AnimatedCounter end={10000} start={0} suffix="+" duration={2000} />
+                  <AnimatedCounter end={3271} start={0} suffix="+" duration={2000} />
                 </span>
-                <span className="text-xs text-slate-400 font-medium">Satisfied Landowners</span>
+                <span className="text-xs text-slate-400 font-medium">3271+ Satisfied Land Owners</span>
               </div>
             </div>
 

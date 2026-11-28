@@ -8,7 +8,7 @@ const CORRIDORS = [
     region: 'West Hyderabad Growth Corridor',
     highways: 'ORR Exit 3 • Mumbai NH-65 • RRR',
     highlights: 'IIT Hyderabad, BHEL, Neopolis/Kokapet proximity, High land value growth.',
-    venturesCount: '3 Ventures (Arrjava, Polam, Mirai)',
+    venturesCount: 'Flagship Arrjava Farms (Patancheru)',
     filterKey: 'Patancheru',
     gradient: 'from-emerald-900 to-slate-900',
     tag: 'Highest Appreciation'
@@ -31,7 +31,7 @@ const CORRIDORS = [
     region: 'Karnataka High-Tech Expansion',
     highways: 'Hosur Road • Peripheral Ring Road',
     highlights: 'Proximity to IT hubs, premium villa development, institutional capital backing.',
-    venturesCount: '2 Ventures (Serene Villas, Abhista Homes)',
+    venturesCount: '2 Ventures (Polam & Serene Villas)',
     filterKey: 'Bengaluru',
     gradient: 'from-slate-900 to-emerald-900',
     tag: 'Residential Tech'

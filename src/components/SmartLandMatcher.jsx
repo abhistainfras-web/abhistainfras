@@ -34,9 +34,7 @@ export default function SmartLandMatcher({ onOpenVisitModal }) {
   // Logic to find best matching venture
   const getMatch = () => {
     if (answers.corridor === 'west') {
-      return answers.goal === 'retreat' 
-        ? PROPERTIES.find((p) => p.id === 'abhista-01') // Arrjava
-        : PROPERTIES.find((p) => p.id === 'abhista-04'); // Mirai
+      return PROPERTIES.find((p) => p.id === 'abhista-01'); // Arrjava Farms
     }
     if (answers.corridor === 'south') {
       return answers.goal === 'residential'

@@ -32,11 +32,11 @@ export default function HomePage({
     { name: "Arrjava Farms", img: "/assets/abhista/clients/Arrjava-farms.png", link: "/projects/abhista-01" },
     { name: "Orchid Bloom", img: "/assets/abhista/clients/Orchid-Blooms.png", link: "/projects/abhista-02" },
     { name: "Oak Tree Farms", img: "/assets/abhista/clients/Oak-tree-farms.png", link: "/projects/abhista-03" },
+    { name: "Aurum", img: "/assets/abhista/home/aurum-logo.png", link: "/projects/abhista-08" },
     { name: "Florance", img: "/assets/abhista/clients/Florance.png", link: "/projects/abhista-09" },
     { name: "Abhista Homes", img: "/assets/abhista/clients/abhista-homes.png", link: "/projects/abhista-11" },
-    { name: "Radha Farms", img: "/assets/abhista/projects/radha-farms.png", link: "/projects/abhista-07" },
-    { name: "Mirai Farms", img: "/assets/abhista/projects/mirai-logo.png", link: "/projects/abhista-04" },
-    { name: "Aurum", img: "/assets/abhista/home/aurum-logo.png", link: "/projects/abhista-08" }
+    { name: "Polam", img: "/assets/abhista/projects/polam.png", link: "/projects/abhista-06" },
+    { name: "Serene Villas", img: "/assets/abhista/projects/serene.png", link: "/projects/abhista-05" }
   ];
 
   return (

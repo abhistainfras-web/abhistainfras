@@ -116,7 +116,7 @@ export default function SearchPalette({ isOpen, onClose, onSelectProperty, curre
 
         {/* Footer info */}
         <div className="p-3 border-t border-white/10 bg-[#080b11] text-[10px] text-slate-500 flex items-center justify-between">
-          <span>Search verified real estate ventures of Abhista Infra’s</span>
+          <span>Search verified real estate ventures of Abhista Infras</span>
           <span>Press <strong>ESC</strong> to dismiss</span>
         </div>
 

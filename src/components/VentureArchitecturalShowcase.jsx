@@ -5,27 +5,22 @@ import { formatCurrencyValue } from './PropertyCard';
 import { MapPin, Trees, Building2, ArrowRight, Download, Eye, ShieldCheck, CheckCircle2, Calendar, Compass, Filter } from 'lucide-react';
 
 export default function VentureArchitecturalShowcase({ onSelectProperty, onOpenVisitModal }) {
-  const [activeCategory, setActiveCategory] = useState('all');
+  const [activeCategory, setActiveCategory] = useState('ongoing');
   const [selectedPropertyId, setSelectedPropertyId] = useState(PROPERTIES[0].id);
 
   const filteredProperties = PROPERTIES.filter((p) => {
-    if (activeCategory === 'farmland') return p.category === 'farmland';
-    if (activeCategory === 'residential') return p.category === 'residential';
     if (activeCategory === 'ongoing') return p.status === 'ongoing';
     if (activeCategory === 'upcoming') return p.status === 'upcoming';
     if (activeCategory === 'completed') return p.status === 'completed';
-    return true;
+    return p.status === 'ongoing';
   });
 
   const activeProperty = PROPERTIES.find((p) => p.id === selectedPropertyId) || PROPERTIES[0];
 
   const categories = [
-    { id: 'all', label: `All 11 Ventures (${PROPERTIES.length})` },
     { id: 'ongoing', label: 'Ongoing Projects' },
-    { id: 'upcoming', label: 'Upcoming Projects' },
-    { id: 'completed', label: 'Completed Benchmarks' },
-    { id: 'farmland', label: 'Managed Farmlands' },
-    { id: 'residential', label: 'HMDA Plotted Gated' }
+    { id: 'completed', label: 'Completed Projects' },
+    { id: 'upcoming', label: 'Upcoming Projects' }
   ];
 
   return (
@@ -54,12 +49,7 @@ export default function VentureArchitecturalShowcase({ onSelectProperty, onOpenV
                 key={c.id}
                 onClick={() => {
                   setActiveCategory(c.id);
-                  const firstInCat = PROPERTIES.find((p) => {
-                    if (c.id === 'farmland') return p.category === 'farmland';
-                    if (c.id === 'residential') return p.category === 'residential';
-                    if (c.id === 'completed') return p.status === 'completed';
-                    return true;
-                  });
+                  const firstInCat = PROPERTIES.find((p) => p.status === c.id);
                   if (firstInCat) setSelectedPropertyId(firstInCat.id);
                 }}
                 className={`px-4 py-2.5 rounded-xl text-xs font-extrabold transition-all whitespace-nowrap ${
@@ -147,10 +137,10 @@ export default function VentureArchitecturalShowcase({ onSelectProperty, onOpenV
                 <p className="text-xs text-slate-300 mt-0.5">Filter by Patancheru, Shamirpet, or Bengaluru</p>
               </div>
               <Link
-                to="/projects"
+                to={`/${activeCategory}-projects`}
                 className="px-4 py-2 rounded-xl bg-[#FDB813] hover:bg-amber-400 text-slate-950 font-bold text-xs uppercase tracking-wider transition-all shrink-0"
               >
-                All 11 Grid
+                View Full Page
               </Link>
             </div>
           </div>

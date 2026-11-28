@@ -166,7 +166,7 @@ export default function PropertyModal({ property, currency = 'INR', onClose, onO
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-slate-100 text-xs">
                 <div>
                   <span className="text-slate-400 uppercase tracking-wider text-[10px] font-semibold">Developer</span>
-                  <div className="text-slate-900 font-semibold mt-0.5">Abhista Infra Developers (Est. 2006)</div>
+                  <div className="text-slate-900 font-semibold mt-0.5">Abhista Infras (Est. 2006)</div>
                 </div>
                 <div>
                   <span className="text-slate-400 uppercase tracking-wider text-[10px] font-semibold">Location</span>

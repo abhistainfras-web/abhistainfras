@@ -405,7 +405,7 @@ export default function ModelCinema({ currency, onSelectProperty, onOpenViewingM
           </div>
 
           <div className="text-[10px] text-slate-500">
-            © {new Date().getFullYear()} Abhista Infra’s. Inspired by Mahira Select Theatrical Architecture.
+            © {new Date().getFullYear()} Abhista Infras. Inspired by Mahira Select Theatrical Architecture.
           </div>
         </div>
       </footer>

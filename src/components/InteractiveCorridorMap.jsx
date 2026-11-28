@@ -16,8 +16,7 @@ const CORRIDORS = [
       'Upcoming Regional Ring Road (RRR) interchange'
     ],
     ventures: [
-      { name: 'Arrjava Farms', id: 'abhista-01', type: 'Managed Farmland', size: '151.5-605 Sq.Yds' },
-      { name: 'Mirai Farms', id: 'abhista-04', type: 'Upcoming Agro Living', size: '250-605 Sq.Yds' }
+      { name: 'Arrjava Farms', id: 'abhista-01', type: 'Managed Farmland', size: '151.5-605 Sq.Yds' }
     ],
     appreciationRate: '16.8% CAGR over 5 Years'
   },
@@ -38,23 +37,7 @@ const CORRIDORS = [
     ],
     appreciationRate: '13.8% CAGR over 5 Years'
   },
-  {
-    id: 'southwest',
-    name: 'South-West Agro Corridor (Shabad / Chevella)',
-    tag: 'Lush Green Weekend Countryside Living',
-    driveTime: '35-40 Mins from Appa Junction / ORR',
-    expressway: 'Chevella - Shabad Arterial Highway',
-    catalysts: [
-      'Dense fertile black soil agricultural belt',
-      'Surrounded by luxury weekend farm houses & golf resorts',
-      'Direct link to proposed Regional Ring Road (RRR) ring',
-      'Peaceful, unpolluted nature lifestyle retreat'
-    ],
-    ventures: [
-      { name: 'Radha Farms', id: 'abhista-07', type: '14-Acre Farmland Estate', size: '267-600 Sq.Yds' }
-    ],
-    appreciationRate: '14.5% CAGR over 5 Years'
-  },
+
   {
     id: 'bengaluru',
     name: 'Bengaluru Southern Corridor',

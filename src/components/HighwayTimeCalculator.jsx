@@ -24,18 +24,7 @@ const COMMUTE_MATRIX = {
       trafficBadge: 'Signal-Free Expressway',
       highlight: 'Direct smooth drive from Neopolis & Wipro Circle'
     },
-    {
-      ventureId: 'abhista-04',
-      name: 'Mirai Farms',
-      location: 'Shankarpally / Mokila',
-      corridor: 'West Green Corridor',
-      time: '28 Mins',
-      distance: '29 km',
-      highway: 'Via Shankarpally 4-Lane Highway',
-      trafficBadge: 'Scenic Green Drive',
-      highlight: 'Just minutes past Mokila luxury villa enclave'
-    },
-    {
+        {
       ventureId: 'abhista-02',
       name: 'Orchid Bloom',
       location: 'JP Darga Road, Kothur',
@@ -57,18 +46,7 @@ const COMMUTE_MATRIX = {
       trafficBadge: 'Clean Air Belt',
       highlight: 'Lush greenery adjacent to Genome Valley & BITS'
     },
-    {
-      ventureId: 'abhista-07',
-      name: 'Radha Farms',
-      location: 'Madhur Village, Shabad Mandal',
-      corridor: 'South-West Agro Corridor',
-      time: '36 Mins',
-      distance: '38 km',
-      highway: 'Via Chevella / Shabad Road',
-      trafficBadge: 'Agro Countryside',
-      highlight: '14-Acre lush farmland near proposed Pharma City ring'
-    }
-  ],
+      ],
   'hitec-city': [
     {
       ventureId: 'abhista-01',
@@ -81,18 +59,7 @@ const COMMUTE_MATRIX = {
       trafficBadge: 'Signal-Free Expressway',
       highlight: 'Straight forward drive from Cyber Towers'
     },
-    {
-      ventureId: 'abhista-04',
-      name: 'Mirai Farms',
-      location: 'Shankarpally / Mokila',
-      corridor: 'West Green Corridor',
-      time: '32 Mins',
-      distance: '33 km',
-      highway: 'Via Tellapur / Mokila Arterial Road',
-      trafficBadge: 'Scenic Green Drive',
-      highlight: 'Rapidly emerging IT executive retreat hub'
-    },
-    {
+        {
       ventureId: 'abhista-02',
       name: 'Orchid Bloom',
       location: 'JP Darga Road, Kothur',
@@ -114,18 +81,7 @@ const COMMUTE_MATRIX = {
       trafficBadge: 'Clean Air Belt',
       highlight: 'Serene drive away from city pollution'
     },
-    {
-      ventureId: 'abhista-07',
-      name: 'Radha Farms',
-      location: 'Madhur Village, Shabad Mandal',
-      corridor: 'South-West Agro Corridor',
-      time: '39 Mins',
-      distance: '41 km',
-      highway: 'Via Chevella Road',
-      trafficBadge: 'Agro Countryside',
-      highlight: 'Peaceful weekend farm gateway'
-    }
-  ],
+      ],
   'jubilee-hills': [
     {
       ventureId: 'abhista-01',
@@ -149,18 +105,7 @@ const COMMUTE_MATRIX = {
       trafficBadge: 'Elevated Corridor',
       highlight: 'Effortless South-bound drive'
     },
-    {
-      ventureId: 'abhista-04',
-      name: 'Mirai Farms',
-      location: 'Shankarpally / Mokila',
-      corridor: 'West Green Corridor',
-      time: '35 Mins',
-      distance: '36 km',
-      highway: 'Via Gachibowli to Shankarpally Road',
-      trafficBadge: 'Arterial Highway',
-      highlight: 'Surrounded by top international schools'
-    },
-    {
+        {
       ventureId: 'abhista-03',
       name: 'Oak Tree Farms',
       location: 'Muduchinthalapally, Shamirpet',
@@ -171,18 +116,7 @@ const COMMUTE_MATRIX = {
       trafficBadge: 'North Corridor',
       highlight: 'Escape to lush green tree canopies'
     },
-    {
-      ventureId: 'abhista-07',
-      name: 'Radha Farms',
-      location: 'Madhur Village, Shabad Mandal',
-      corridor: 'South-West Agro Corridor',
-      time: '41 Mins',
-      distance: '43 km',
-      highway: 'Via Appa Junction & Shabad Road',
-      trafficBadge: 'Agro Countryside',
-      highlight: 'Rich black soil farmlands'
-    }
-  ],
+      ],
   'airport': [
     {
       ventureId: 'abhista-02',
@@ -195,18 +129,7 @@ const COMMUTE_MATRIX = {
       trafficBadge: 'Airport SEZ Corridor',
       highlight: 'Closest prime plotted venture to RGIA Shamshabad'
     },
-    {
-      ventureId: 'abhista-07',
-      name: 'Radha Farms',
-      location: 'Madhur Village, Shabad Mandal',
-      corridor: 'South-West Agro Corridor',
-      time: '24 Mins',
-      distance: '26 km',
-      highway: 'Via Shamshabad - Shabad Link Road',
-      trafficBadge: 'Quick Agro Access',
-      highlight: 'Strategic proximity to aerotropolis logistics'
-    },
-    {
+        {
       ventureId: 'abhista-01',
       name: 'Arrjava Farms',
       location: 'Begumpet, Patancheru',
@@ -217,18 +140,7 @@ const COMMUTE_MATRIX = {
       trafficBadge: '100% Signal-Free ORR',
       highlight: 'Smooth 100km/h cruising speed highway'
     },
-    {
-      ventureId: 'abhista-04',
-      name: 'Mirai Farms',
-      location: 'Shankarpally / Mokila',
-      corridor: 'West Green Corridor',
-      time: '35 Mins',
-      distance: '42 km',
-      highway: 'Via ORR Exit 1 towards Kollur & Shankarpally',
-      trafficBadge: 'Scenic Drive',
-      highlight: 'Seamless travel from domestic & international flights'
-    },
-    {
+        {
       ventureId: 'abhista-03',
       name: 'Oak Tree Farms',
       location: 'Muduchinthalapally, Shamirpet',
@@ -263,18 +175,7 @@ const COMMUTE_MATRIX = {
       trafficBadge: 'Fast North Link',
       highlight: 'Quick drive through Bachupally educational hub'
     },
-    {
-      ventureId: 'abhista-04',
-      name: 'Mirai Farms',
-      location: 'Shankarpally / Mokila',
-      corridor: 'West Green Corridor',
-      time: '32 Mins',
-      distance: '31 km',
-      highway: 'Via BHEL & Patancheru - Shankarpally Road',
-      trafficBadge: 'State Highway',
-      highlight: 'Smooth countryside access'
-    },
-    {
+        {
       ventureId: 'abhista-02',
       name: 'Orchid Bloom',
       location: 'JP Darga Road, Kothur',
@@ -285,18 +186,7 @@ const COMMUTE_MATRIX = {
       trafficBadge: 'High-Speed Ring Road',
       highlight: 'Rapid transit bypass avoiding downtown traffic'
     },
-    {
-      ventureId: 'abhista-07',
-      name: 'Radha Farms',
-      location: 'Madhur Village, Shabad Mandal',
-      corridor: 'South-West Agro Corridor',
-      time: '45 Mins',
-      distance: '48 km',
-      highway: 'Via ORR to Shabad Road',
-      trafficBadge: 'Countryside Access',
-      highlight: 'Accessible retreat for North-West residents'
-    }
-  ],
+      ],
   'bengaluru-ecity': [
     {
       ventureId: 'abhista-05',

@@ -22,7 +22,7 @@ export default function ConciergeSection({ onOpenViewingModal }) {
             The Abhista Advantage
           </div>
           <h2 className="font-serif text-3xl sm:text-5xl font-medium text-white tracking-tight">
-            Why Investors Choose <span className="italic font-normal gold-gradient-text">Abhista Infra’s</span>
+            Why Investors Choose <span className="italic font-normal gold-gradient-text">Abhista Infras</span>
           </h2>
           <p className="text-slate-400 text-sm sm:text-base font-light mt-3">
             Pioneered by {COMPANY_INFO.founder}. Built on {COMPANY_INFO.philosophy}.

@@ -287,7 +287,7 @@ export default function AgroYieldCalculator({ onOpenVisitModal }) {
               <button
                 onClick={() => onOpenVisitModal && onOpenVisitModal({
                   title: `Agro Farmland Dossier - ${acreage} Acre ${selectedModel.name}`,
-                  location: 'Arrjava Farms / Oak Tree / Radha Farms'
+                  location: 'Arrjava Farms / Oak Tree Farms'
                 })}
                 className="w-full py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs uppercase tracking-wider transition-all shadow-md shadow-emerald-600/30 flex items-center justify-center gap-2"
               >

@@ -74,7 +74,7 @@ export default function MahiraFooter({ onOpenViewingModal }) {
               <li><a href="#explore" className="hover:text-[#e8c87a] transition-colors">Arrjava Farms (Patancheru)</a></li>
               <li><a href="#explore" className="hover:text-[#e8c87a] transition-colors">Orchid Bloom HMDA</a></li>
               <li><a href="#explore" className="hover:text-[#e8c87a] transition-colors">Oak Tree Farms (Shamirpet)</a></li>
-              <li><a href="#explore" className="hover:text-[#e8c87a] transition-colors">Mirai Farms (85 Acres, NH-44)</a></li>
+              <li><a href="#explore" className="hover:text-[#e8c87a] transition-colors">Polam Organic Farmlands (Bengaluru)</a></li>
               <li><a href="#explore" className="hover:text-[#e8c87a] transition-colors">Serene Luxury Villas (Bengaluru)</a></li>
             </ul>
           </div>
@@ -115,7 +115,7 @@ export default function MahiraFooter({ onOpenViewingModal }) {
             <div className="w-7 h-7 rounded-lg border border-[#c9a35f]/50 bg-[#0c140e] flex items-center justify-center text-[#e8c87a] font-serif font-bold text-xs">
               A
             </div>
-            <span>© 2006–{new Date().getFullYear()} Abhista Infra Developers Pvt Ltd. All Rights Reserved.</span>
+            <span>© 2006–{new Date().getFullYear()} Abhista Infras. All Rights Reserved.</span>
           </div>
 
           <div className="text-center md:text-right">

@@ -95,7 +95,7 @@ export default function ProjectsPage({ onOpenVisitModal }) {
               onClick={() => onOpenVisitModal(null)}
               className="px-6 py-3.5 rounded-xl bg-[#FDB813] hover:bg-[#e6a50e] text-slate-950 font-bold text-xs uppercase tracking-wider transition-all shadow-md whitespace-nowrap self-start md:self-auto"
             >
-              Book Free Site Visit
+              Book Site Visit
             </button>
           </div>
         </div>

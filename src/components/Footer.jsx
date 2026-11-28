@@ -103,7 +103,7 @@ export default function Footer({ onOpenViewingModal }) {
           </div>
 
           <div className="text-[10px] text-slate-500 text-center md:text-right font-light leading-relaxed max-w-sm">
-            © {new Date().getFullYear()} Abhista Infra’s. All Rights Reserved. Built with strict adherence to Vedic Vaastu principles and 100% verified legal titles.
+            © {new Date().getFullYear()} Abhista Infras. All Rights Reserved. Built with strict adherence to Vedic Vaastu principles and 100% verified legal titles.
           </div>
         </div>
 

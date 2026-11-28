@@ -16,12 +16,12 @@ const ROUTE_META = {
     desc: 'Explore active ongoing plotted ventures and agro-retreats with company-owned machinery development and spot registration.'
   },
   '/upcoming-projects': {
-    title: 'Upcoming Projects | Serene Villas, Polam & Mirai Farms | Abhista Infras',
+    title: 'Upcoming Projects | Polam & Serene Villas | Abhista Infras',
     desc: 'Discover our upcoming plotted and villa developments across Hyderabad & Bengaluru with early investor allocations.'
   },
   '/completed-projects': {
     title: 'Completed Benchmarks & Delivered Landmarks | Abhista Infras',
-    desc: 'Over 20 completed benchmarks spanning 822+ acres delivered across Hyderabad and Bengaluru with 100% clear legal titles.'
+    desc: 'Over 20 completed benchmarks spanning 300+ acres developed across Hyderabad and Bengaluru with 100% clear legal titles.'
   },
   '/corridors': {
     title: 'Strategic Growth Corridors | Outer Ring Road (ORR) & NH-44 | Abhista Infras',

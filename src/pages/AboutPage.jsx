@@ -8,7 +8,7 @@ export default function AboutPage({ onOpenVisitModal }) {
   const milestones = [
     {
       year: '2016',
-      title: 'Incorporation of Abhista Infra Developers',
+      title: 'Establishment of Abhista Infras',
       desc: 'Formally incorporated Abhista Infra with complete backward integration—investing in company-owned heavy machinery, road rollers, and in-house legal cadres.'
     },
     {
@@ -24,7 +24,7 @@ export default function AboutPage({ onOpenVisitModal }) {
     {
       year: '2026',
       title: 'Flagship Benchmark Deliveries',
-      desc: '1,200+ acres masterplanned, 25+ delivered ventures, and over 10,000 delighted land owners across South India.'
+      desc: '300+ acres developed, 20+ delivered benchmarks, and over 3271+ delighted land owners across South India.'
     }
   ];
 
@@ -97,15 +97,15 @@ export default function AboutPage({ onOpenVisitModal }) {
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-slate-100 text-center">
               <div>
                 <div className="text-3xl font-extrabold text-[#d99600]">
-                  <AnimatedCounter end={10} start={0} suffix="+" duration={1600} />
+                  <AnimatedCounter end={6} start={0} suffix="+" duration={1600} />
                 </div>
-                <div className="text-xs text-slate-500 font-semibold mt-1">Years of Abhista Infras</div>
+                <div className="text-xs text-slate-500 font-semibold mt-1">6+ Years Journey</div>
               </div>
               <div>
                 <div className="text-3xl font-extrabold text-[#d99600]">
-                  <AnimatedCounter end={1200} start={0} suffix="+" duration={1800} />
+                  <AnimatedCounter end={300} start={0} suffix="+" duration={1800} />
                 </div>
-                <div className="text-xs text-slate-500 font-semibold mt-1">Acres Masterplanned</div>
+                <div className="text-xs text-slate-500 font-semibold mt-1">300+ Acres Developed</div>
               </div>
               <div>
                 <div className="text-3xl font-extrabold text-[#d99600]">
@@ -115,9 +115,9 @@ export default function AboutPage({ onOpenVisitModal }) {
               </div>
               <div>
                 <div className="text-3xl font-extrabold text-[#d99600]">
-                  <AnimatedCounter end={10000} start={0} suffix="+" duration={2000} />
+                  <AnimatedCounter end={3271} start={0} suffix="+" duration={2000} />
                 </div>
-                <div className="text-xs text-slate-500 font-semibold mt-1">Happy Families</div>
+                <div className="text-xs text-slate-500 font-semibold mt-1">3271+ Satisfied Land Owners</div>
               </div>
             </div>
           </div>

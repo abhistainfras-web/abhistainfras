@@ -54,27 +54,27 @@ export default function BrandStory() {
             </div>
 
             <blockquote className="text-sm sm:text-base text-slate-700 leading-relaxed italic">
-              "When we established Abhista Infra in 2016, real estate was fraught with ambiguous paperwork, delayed layout development, and broken promises. We made a binding commitment: every single square yard we sell must have unassailable 30-year link titles, prompt registration, and complete infrastructure developed before handover."
+              "When we established Abhista Infras in 2016, real estate was fraught with ambiguous paperwork, delayed layout development, and broken promises. We made a binding commitment: every single square yard we sell must have unassailable 30-year link titles, prompt registration, and complete infrastructure developed before handover."
             </blockquote>
 
             <div className="border-t border-slate-200 pt-6 grid grid-cols-3 gap-4 text-center sm:text-left">
               <div>
                 <div className="text-2xl sm:text-3xl font-black text-slate-900">
-                  <AnimatedCounter end={2016} start={2000} duration={1600} useIndianFormat={false} />
+                  <AnimatedCounter end={6} start={0} suffix="+" duration={1400} />
                 </div>
-                <div className="text-[11px] text-slate-500 font-semibold mt-0.5">Established Year</div>
+                <div className="text-[11px] text-slate-500 font-semibold mt-0.5">6+ Years Journey</div>
               </div>
               <div>
                 <div className="text-2xl sm:text-3xl font-black text-[#b37a00]">
-                  <AnimatedCounter end={2016} start={2000} duration={1700} useIndianFormat={false} />
+                  <AnimatedCounter end={300} start={0} suffix="+" duration={1800} />
                 </div>
-                <div className="text-[11px] text-slate-500 font-semibold mt-0.5">Abhista Infra Incorp.</div>
+                <div className="text-[11px] text-slate-500 font-semibold mt-0.5">300+ Acres Developed</div>
               </div>
               <div>
                 <div className="text-2xl sm:text-3xl font-black text-emerald-700">
-                  <AnimatedCounter end={10000} start={0} suffix="+" duration={2000} />
+                  <AnimatedCounter end={3271} start={0} suffix="+" duration={2000} />
                 </div>
-                <div className="text-[11px] text-slate-500 font-semibold mt-0.5">Happy Landowners</div>
+                <div className="text-[11px] text-slate-500 font-semibold mt-0.5">3271+ Land Owners</div>
               </div>
             </div>
           </div>
@@ -107,7 +107,7 @@ export default function BrandStory() {
               </div>
               <h4 className="text-base font-bold text-slate-900 mb-2">Lifelong Asset Management</h4>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                For our organic managed farm communities (like Arrjava Farms and Mirai), our agricultural staff handles cultivation, drip irrigation, and harvesting with revenue share.
+                For our organic managed farm communities (like Arrjava Farms and Oak Tree Farms), our agricultural staff handles cultivation, drip irrigation, and harvesting with revenue share.
               </p>
             </div>
           </div>
@@ -118,27 +118,27 @@ export default function BrandStory() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 p-8 sm:p-10 rounded-2xl bg-slate-950 text-white border border-slate-800 shadow-xl">
           <div>
             <div className="text-3xl sm:text-4xl font-black text-white">
-              <AnimatedCounter end={18} start={0} suffix="+" duration={1600} />
+              <AnimatedCounter end={6} start={0} suffix="+" duration={1400} />
             </div>
-            <div className="text-xs sm:text-sm text-slate-400 font-medium mt-1">Years of Operational Excellence</div>
+            <div className="text-xs sm:text-sm text-slate-400 font-medium mt-1">6+ Years Journey</div>
           </div>
           <div>
             <div className="text-3xl sm:text-4xl font-black text-[#FDB813]">
-              <AnimatedCounter end={1200} start={0} suffix="+" duration={1800} />
+              <AnimatedCounter end={300} start={0} suffix="+" duration={1800} />
             </div>
-            <div className="text-xs sm:text-sm text-slate-400 font-medium mt-1">Acres Master-Planned</div>
+            <div className="text-xs sm:text-sm text-slate-400 font-medium mt-1">300+ Acres Developed</div>
           </div>
           <div>
             <div className="text-3xl sm:text-4xl font-black text-white">
-              <AnimatedCounter end={25} start={0} suffix="+" duration={1600} />
+              <AnimatedCounter end={3271} start={0} suffix="+" duration={2000} />
             </div>
-            <div className="text-xs sm:text-sm text-slate-400 font-medium mt-1">Delivered Gated Ventures</div>
+            <div className="text-xs sm:text-sm text-slate-400 font-medium mt-1">3271+ Satisfied Owners</div>
           </div>
           <div>
             <div className="text-3xl sm:text-4xl font-black text-[#FDB813]">
               <AnimatedCounter end={100} start={0} suffix="%" duration={1600} />
             </div>
-            <div className="text-xs sm:text-sm text-slate-400 font-medium mt-1">Clean Title Clearances</div>
+            <div className="text-xs sm:text-sm text-slate-400 font-medium mt-1">100% Clear Link Titles</div>
           </div>
         </div>
 

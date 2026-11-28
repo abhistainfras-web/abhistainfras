@@ -6,7 +6,10 @@ export const CURRENCIES = {
 };
 
 export const COMPANY_INFO = {
-  name: "Abhista Infra’s",
+  name: "Abhista Infras",
+  yearsJourney: "6+ Years Journey",
+  acresDeveloped: "300+ Acres Developed",
+  satisfiedOwners: "3271+ Satisfied Land Owners",
   tagline: "A Step Beyond Building Your Home to Meet Your Dreams",
   subtitle: "Your entry point to exceptional real estate opportunities in the heart of Hyderabad & Bangalore",
   founder: "Mr. M. Ramachandra Reddy",
@@ -367,46 +370,7 @@ export const PROPERTIES = [
       'Immediate Spot Registration with Verified Revenue Records'
     ]
   },
-  {
-    id: 'abhista-04',
-    title: 'Mirai Farms',
-    subtitle: 'Contemporary Managed Agro-Living with Leisure Clubhouse in West Corridor',
-    tag: 'Upcoming Managed Farmland',
-    category: 'farmland',
-    status: 'upcoming',
-    location: 'Begumpet, Patancheru Growth Hub, Hyderabad',
-    enclave: 'Patancheru / Mumbai Highway Corridor',
-    city: 'Hyderabad',
-    state: 'Telangana',
-    priceINR: 4800000,
-    priceFormatted: '₹48,00,000 (From ₹30,000/sq.yd)',
-    plotSize: '160 Sq. Yards',
-    landExtent: '18 Acres Eco Enclave',
-    approval: 'Panchayat & Legal Due Diligence Verified',
-    capRate: '8.2%',
-    projectedYield: '8.9% / yr',
-    appreciation5Y: '+65%',
-    residencyBenefit: 'Complete Managed Farm Service & Harvesting Share',
-    heroImage: '/assets/abhista/projects/mirai-farms.jpg',
-    layoutImage: '/assets/abhista/projects/mirai-farms.jpg',
-    brochurePdf: '/assets/abhista/projects/mirai-brouchure.pdf',
-    images: [
-      '/assets/abhista/projects/mirai-farms.jpg',
-      '/assets/abhista/projects/mirai-logo.png',
-      '/assets/abhista/home/about-4.png'
-    ],
-    description: 'Mirai Farms merges Japanese minimalist serenity with South Indian farmland fertility. Designed for young tech professionals and families desiring a weekend farm retreat just minutes from Outer Ring Road (ORR Exit 3) in Patancheru.',
-    features: [
-      'Professionally Managed Agro-Living Model',
-      'Integrated Leisure Clubhouse with Indoor Games & Lounge',
-      'Drip Irrigation Connected to Every Plot',
-      'High-Value Sandalwood & Malabar Neem Tree Plantations',
-      'Wide All-Weather Roads with Solar Streetlights',
-      'Water & Electricity Hookups Delivered to Plot Corner',
-      '100% Clear Legal Title Verified by Senior High Court Advocates'
-    ]
-  },
-  {
+    {
     id: 'abhista-05',
     title: 'Serene Villas',
     subtitle: 'High-Elevation Gated Community & Farmland in South Bengaluru Corridor',
@@ -480,46 +444,7 @@ export const PROPERTIES = [
       'Immediate Spot Registration Availability'
     ]
   },
-  {
-    id: 'abhista-07',
-    title: 'Radha Farms',
-    subtitle: 'Expansive 14-Acre Lush Green Farmland Community in Shabad Mandal',
-    tag: 'Completed Farmland',
-    category: 'farmland',
-    status: 'completed',
-    location: 'Madhur Village, Shabad Mandal, Rangareddy District',
-    enclave: 'Shabad & Chevella Greenfield Corridor',
-    city: 'Hyderabad',
-    state: 'Telangana',
-    priceINR: 3800000,
-    priceFormatted: '₹38,00,000 (From ₹14,200/sq.yd)',
-    plotSize: '267 Sq. Yards',
-    landExtent: '14 Acres Greenfield',
-    approval: 'Panchayat & 100% Clear Title Due Diligence',
-    capRate: '8.5%',
-    projectedYield: '9.4% / yr',
-    appreciation5Y: '+75%',
-    residencyBenefit: '100% Delivered Benchmark / Active Farm Enclave',
-    heroImage: '/assets/abhista/home/seven_oks-banner.jpg',
-    layoutImage: '/assets/abhista/projects/radhaHomes-layout.jpg',
-    brochurePdf: '/assets/abhista/projects/radha-homes.pdf',
-    images: [
-      '/assets/abhista/home/seven_oks-banner.jpg',
-      '/assets/abhista/projects/radha-farms.png',
-      '/assets/abhista/projects/radhaHomes-layout.jpg'
-    ],
-    description: 'Radha Farms spans 14 acres of lush green land in Madhur Village, Shabad Mandal. Created for those looking to escape the hustle and bustle of city life, offering 267 Sq. Yard farm plots with 100% clear titles, peaceful neighborhood, and rich fertility.',
-    features: [
-      '14 Acres of Delivered, Fully Demarcated Greenfield Farmland',
-      'Independent 267 Sq. Yard Housing Plots with Fencing',
-      'Grand Entrance Gate with 24/7 Security Guards',
-      'Wide BT All-Weather Internal Layout Roads',
-      'Fruit & Shade Tree Plantations with Drip Irrigation',
-      'Proximity to Shabad Mandal Headquarters and Chevella Road',
-      'Immediate Registration with Verified Revenue Records'
-    ]
-  },
-  {
+    {
     id: 'abhista-08',
     title: 'Aurum',
     subtitle: 'Signature Luxury Gated Community in High-Growth Medchal Zone',
@@ -563,7 +488,7 @@ export const PROPERTIES = [
     tag: 'Completed Project',
     category: 'residential',
     status: 'completed',
-    location: 'Kothur Corridor, Bangalore Highway, Hyderabad',
+    location: 'Bangalore Highway Corridor, Hyderabad',
     enclave: 'Bangalore Highway NH-44 Hub',
     city: 'Hyderabad',
     state: 'Telangana',

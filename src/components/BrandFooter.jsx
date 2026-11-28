@@ -156,23 +156,34 @@ export default function BrandFooter({ onOpenVisitModal }) {
             </div>
           </div>
 
-          {/* Col 2: All 10 Ventures (3 cols) */}
+          {/* Col 2: Projects Portfolio (3 cols) */}
           <div className="lg:col-span-3 space-y-3">
             <h4 className="text-xs font-bold uppercase tracking-widest text-[#FDB813]">
-              Featured Ventures
+              Projects Portfolio
             </h4>
             <ul className="space-y-2 text-xs text-slate-400">
-              {PROPERTIES.slice(0, 7).map((p) => (
-                <li key={p.id}>
-                  <Link to={`/projects/${p.id}`} className="hover:text-white transition-colors flex items-center justify-between">
-                    <span>{p.title}</span>
-                    <span className="text-[10px] text-slate-500">{p.location.split(',')[0]}</span>
-                  </Link>
-                </li>
-              ))}
               <li>
-                <Link to="/projects" className="text-xs font-bold text-[#FDB813] hover:underline pt-1 block">
-                  View All 11 Ventures &rarr;
+                <Link to="/ongoing-projects?city=hyderabad" className="hover:text-white transition-colors flex items-center justify-between">
+                  <span className="font-semibold text-slate-200">Ongoing Projects</span>
+                  <span className="text-[10px] text-[#FDB813]">Arrjava &amp; Oak Tree</span>
+                </Link>
+              </li>
+              <li>
+                <Link to="/completed-projects?city=hyderabad" className="hover:text-white transition-colors flex items-center justify-between">
+                  <span className="font-semibold text-slate-200">Completed Benchmarks</span>
+                  <span className="text-[10px] text-emerald-400">Orchid, Aurum &amp; Florance</span>
+                </Link>
+              </li>
+              <li>
+                <Link to="/upcoming-projects?city=bengaluru" className="hover:text-white transition-colors flex items-center justify-between">
+                  <span className="font-semibold text-slate-200">Upcoming Projects</span>
+                  <span className="text-[10px] text-blue-400">Polam &amp; Serene Villas</span>
+                </Link>
+              </li>
+              <li>
+                <Link to="/completed-projects?city=bengaluru" className="hover:text-white transition-colors flex items-center justify-between">
+                  <span className="font-semibold text-slate-200">Bengaluru Delivered</span>
+                  <span className="text-[10px] text-slate-500">7 Landmarks</span>
                 </Link>
               </li>
             </ul>
@@ -189,9 +200,7 @@ export default function BrandFooter({ onOpenVisitModal }) {
                   Interactive Studio
                 </Link>
               </li>
-              <li>
-                <Link to="/projects" className="hover:text-white transition-colors">All 11 Ventures</Link>
-              </li>
+              
               <li>
                 <Link to="/about" className="hover:text-white transition-colors">Our Legacy (Since 2016)</Link>
               </li>
@@ -240,7 +249,7 @@ export default function BrandFooter({ onOpenVisitModal }) {
         {/* Bottom Legal & Copyright Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
           <p>
-            &copy; {new Date().getFullYear()} Abhista Infra Developers. All rights reserved.
+            &copy; {new Date().getFullYear()} Abhista Infras. All rights reserved.
           </p>
 
           <div className="flex items-center gap-3 text-xs text-slate-400">

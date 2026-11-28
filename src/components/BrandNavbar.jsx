@@ -47,10 +47,11 @@ export default function BrandNavbar({ onOpenVisitModal }) {
   };
 
   const handleMouseLeave = () => {
-    closeTimer.current = setTimeout(() => setActiveDropdown(null), 120);
+    closeTimer.current = setTimeout(() => setActiveDropdown(null), 300);
   };
 
   const toggleDropdown = (name) => {
+    if (closeTimer.current) clearTimeout(closeTimer.current);
     setActiveDropdown((prev) => (prev === name ? null : name));
   };
 
@@ -91,6 +92,7 @@ export default function BrandNavbar({ onOpenVisitModal }) {
             >
               <button
                 onClick={() => toggleDropdown('about')}
+                data-testid="about-dropdown-btn"
                 className={`text-[13px] font-bold tracking-wider uppercase whitespace-nowrap px-3 py-1 transition-colors flex items-center gap-1 ${
                   location.pathname === '/about' || location.pathname === '/history' || location.pathname === '/sustainability'
                     ? 'text-[#b37a00] font-extrabold'
@@ -153,6 +155,7 @@ export default function BrandNavbar({ onOpenVisitModal }) {
             >
               <button
                 onClick={() => toggleDropdown('projects')}
+                data-testid="projects-dropdown-btn"
                 className={`text-[13px] font-bold tracking-wider uppercase whitespace-nowrap px-3 py-1 transition-colors flex items-center gap-1 ${
                   location.pathname.startsWith('/projects') || location.pathname.includes('ongoing') || location.pathname.includes('completed')
                     ? 'text-[#b37a00] font-extrabold'
@@ -164,58 +167,114 @@ export default function BrandNavbar({ onOpenVisitModal }) {
               </button>
 
               {activeDropdown === 'projects' && (
-                <div className="absolute top-full left-0 w-72 bg-white border border-slate-200 rounded-2xl shadow-xl py-2 px-2 z-50 animate-fade-in">
-                  <NavLink
-                    to="/projects"
-                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group"
-                  >
-                    <div className="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 group-hover:bg-[#FDB813] group-hover:text-slate-950 transition-colors">
-                      <Building2 className="w-4 h-4" />
+                <div className="absolute top-full left-1/2 -translate-x-1/2 w-[540px] bg-white border border-slate-200 rounded-2xl shadow-2xl p-4 z-50 animate-fade-in grid grid-cols-2 gap-4">
+                  {/* Hyderabad Column */}
+                  <div className="space-y-2">
+                    <div className="flex items-center gap-2 pb-2 border-b border-slate-100">
+                      <div className="w-6 h-6 rounded-lg bg-amber-50 text-[#b37a00] flex items-center justify-center">
+                        <MapPin className="w-3.5 h-3.5" />
+                      </div>
+                      <div>
+                        <span className="text-xs font-black uppercase tracking-wider text-slate-900 block leading-tight">Hyderabad</span>
+                        <span className="text-[10px] text-slate-500">Telangana Growth Nodes</span>
+                      </div>
                     </div>
-                    <div>
-                      <div className="text-xs font-bold text-slate-900 group-hover:text-[#b37a00]">All 11 Ventures</div>
-                      <p className="text-[11px] text-slate-500 leading-tight mt-0.5">Complete land & farmland portfolio</p>
-                    </div>
-                  </NavLink>
 
-                  <NavLink
-                    to="/ongoing-projects"
-                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group"
-                  >
-                    <div className="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 group-hover:bg-[#FDB813] group-hover:text-slate-950 transition-colors">
-                      <Trees className="w-4 h-4" />
-                    </div>
-                    <div>
-                      <div className="text-xs font-bold text-slate-900 group-hover:text-[#b37a00]">Ongoing Projects</div>
-                      <p className="text-[11px] text-slate-500 leading-tight mt-0.5">Arrjava Farms &amp; Oak Tree Farms</p>
-                    </div>
-                  </NavLink>
+                    <div className="space-y-1">
+                      <NavLink
+                        to="/ongoing-projects?city=hyderabad"
+                        className="flex items-start gap-2.5 p-2 rounded-xl hover:bg-slate-50 transition-colors group"
+                      >
+                        <div className="w-6 h-6 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 group-hover:bg-[#FDB813] group-hover:text-slate-950 transition-colors mt-0.5">
+                          <Trees className="w-3.5 h-3.5" />
+                        </div>
+                        <div>
+                          <div className="text-xs font-bold text-slate-900 group-hover:text-[#b37a00]">Ongoing Projects</div>
+                          <p className="text-[11px] text-slate-500 leading-tight">Arrjava Farms &amp; Oak Tree Farms</p>
+                        </div>
+                      </NavLink>
 
-                  <NavLink
-                    to="/upcoming-projects"
-                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group"
-                  >
-                    <div className="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 group-hover:bg-[#FDB813] group-hover:text-slate-950 transition-colors">
-                      <Sparkles className="w-4 h-4" />
-                    </div>
-                    <div>
-                      <div className="text-xs font-bold text-slate-900 group-hover:text-[#b37a00]">Upcoming Projects</div>
-                      <p className="text-[11px] text-slate-500 leading-tight mt-0.5">Serene Villas, Polam &amp; Mirai</p>
-                    </div>
-                  </NavLink>
+                      <NavLink
+                        to="/completed-projects?city=hyderabad"
+                        className="flex items-start gap-2.5 p-2 rounded-xl hover:bg-slate-50 transition-colors group"
+                      >
+                        <div className="w-6 h-6 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 group-hover:bg-[#FDB813] group-hover:text-slate-950 transition-colors mt-0.5">
+                          <ShieldCheck className="w-3.5 h-3.5" />
+                        </div>
+                        <div>
+                          <div className="text-xs font-bold text-slate-900 group-hover:text-[#b37a00]">Completed Projects</div>
+                          <p className="text-[11px] text-slate-500 leading-tight">Orchid Bloom, Aurum, Florance</p>
+                        </div>
+                      </NavLink>
 
-                  <NavLink
-                    to="/completed-projects"
-                    className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group"
-                  >
-                    <div className="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 group-hover:bg-[#FDB813] group-hover:text-slate-950 transition-colors">
-                      <ShieldCheck className="w-4 h-4" />
+                      <NavLink
+                        to="/upcoming-projects?city=hyderabad"
+                        className="flex items-start gap-2.5 p-2 rounded-xl hover:bg-slate-50 transition-colors group"
+                      >
+                        <div className="w-6 h-6 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 group-hover:bg-[#FDB813] group-hover:text-slate-950 transition-colors mt-0.5">
+                          <Sparkles className="w-3.5 h-3.5" />
+                        </div>
+                        <div>
+                          <div className="text-xs font-bold text-slate-900 group-hover:text-[#b37a00]">Upcoming Projects</div>
+                          <p className="text-[11px] text-slate-500 leading-tight">Priority Expressways Pipeline</p>
+                        </div>
+                      </NavLink>
                     </div>
-                    <div>
-                      <div className="text-xs font-bold text-slate-900 group-hover:text-[#b37a00]">Completed Benchmarks</div>
-                      <p className="text-[11px] text-slate-500 leading-tight mt-0.5">Orchid Bloom &amp; Delivered Landmarks</p>
+                  </div>
+
+                  {/* Bengaluru Column */}
+                  <div className="space-y-2 border-l border-slate-100 pl-4">
+                    <div className="flex items-center gap-2 pb-2 border-b border-slate-100">
+                      <div className="w-6 h-6 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center">
+                        <MapPin className="w-3.5 h-3.5" />
+                      </div>
+                      <div>
+                        <span className="text-xs font-black uppercase tracking-wider text-slate-900 block leading-tight">Bengaluru</span>
+                        <span className="text-[10px] text-slate-500">Karnataka Tech Extension</span>
+                      </div>
                     </div>
-                  </NavLink>
+
+                    <div className="space-y-1">
+                      <NavLink
+                        to="/ongoing-projects?city=bengaluru"
+                        className="flex items-start gap-2.5 p-2 rounded-xl hover:bg-slate-50 transition-colors group"
+                      >
+                        <div className="w-6 h-6 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 group-hover:bg-[#FDB813] group-hover:text-slate-950 transition-colors mt-0.5">
+                          <Trees className="w-3.5 h-3.5" />
+                        </div>
+                        <div>
+                          <div className="text-xs font-bold text-slate-900 group-hover:text-[#b37a00]">Ongoing Projects</div>
+                          <p className="text-[11px] text-slate-500 leading-tight">Agro Expansion Phases</p>
+                        </div>
+                      </NavLink>
+
+                      <NavLink
+                        to="/completed-projects?city=bengaluru"
+                        className="flex items-start gap-2.5 p-2 rounded-xl hover:bg-slate-50 transition-colors group"
+                      >
+                        <div className="w-6 h-6 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 group-hover:bg-[#FDB813] group-hover:text-slate-950 transition-colors mt-0.5">
+                          <ShieldCheck className="w-3.5 h-3.5" />
+                        </div>
+                        <div>
+                          <div className="text-xs font-bold text-slate-900 group-hover:text-[#b37a00]">Completed Projects</div>
+                          <p className="text-[11px] text-slate-500 leading-tight">7 Delivered Landmark Enclaves</p>
+                        </div>
+                      </NavLink>
+
+                      <NavLink
+                        to="/upcoming-projects?city=bengaluru"
+                        className="flex items-start gap-2.5 p-2 rounded-xl hover:bg-slate-50 transition-colors group"
+                      >
+                        <div className="w-6 h-6 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 group-hover:bg-[#FDB813] group-hover:text-slate-950 transition-colors mt-0.5">
+                          <Sparkles className="w-3.5 h-3.5" />
+                        </div>
+                        <div>
+                          <div className="text-xs font-bold text-slate-900 group-hover:text-[#b37a00]">Upcoming Projects</div>
+                          <p className="text-[11px] text-slate-500 leading-tight">Polam &amp; Serene Villas</p>
+                        </div>
+                      </NavLink>
+                    </div>
+                  </div>
                 </div>
               )}
             </div>
@@ -233,6 +292,7 @@ export default function BrandNavbar({ onOpenVisitModal }) {
             >
               <button
                 onClick={() => toggleDropdown('company')}
+                data-testid="company-dropdown-btn"
                 className={`text-[13px] font-bold tracking-wider uppercase whitespace-nowrap px-3 py-1 transition-colors flex items-center gap-1 ${
                   location.pathname === '/investor-relations' || location.pathname === '/careers' || location.pathname === '/calculator'
                     ? 'text-[#b37a00] font-extrabold'
@@ -404,22 +464,46 @@ export default function BrandNavbar({ onOpenVisitModal }) {
               </div>
             </div>
 
-            {/* Projects */}
-            <div className="pt-1">
-              <span className="text-[11px] font-black uppercase tracking-wider text-slate-400 block mb-1.5 px-2">Projects Portfolio</span>
-              <div className="space-y-0.5 pl-3 border-l-2 border-slate-300">
-                <NavLink to="/projects" onClick={() => setMobileMenuOpen(false)} className={({ isActive }) => `flex items-center min-h-[40px] py-1.5 px-2 text-xs font-semibold rounded-lg transition-colors ${isActive ? 'text-[#b37a00]' : 'text-slate-700 hover:text-[#b37a00]'}`}>
-                  All 11 Flagship Ventures
-                </NavLink>
-                <NavLink to="/ongoing-projects" onClick={() => setMobileMenuOpen(false)} className={({ isActive }) => `flex items-center min-h-[40px] py-1.5 px-2 text-xs font-semibold rounded-lg transition-colors ${isActive ? 'text-[#b37a00]' : 'text-slate-700 hover:text-[#b37a00]'}`}>
-                  Ongoing Projects (Arrjava Farms, Oak Tree Farms)
-                </NavLink>
-                <NavLink to="/upcoming-projects" onClick={() => setMobileMenuOpen(false)} className={({ isActive }) => `flex items-center min-h-[40px] py-1.5 px-2 text-xs font-semibold rounded-lg transition-colors ${isActive ? 'text-[#b37a00]' : 'text-slate-700 hover:text-[#b37a00]'}`}>
-                  Upcoming Projects (Serene Villas, Polam, Mirai)
-                </NavLink>
-                <NavLink to="/completed-projects" onClick={() => setMobileMenuOpen(false)} className={({ isActive }) => `flex items-center min-h-[40px] py-1.5 px-2 text-xs font-semibold rounded-lg transition-colors ${isActive ? 'text-[#b37a00]' : 'text-slate-700 hover:text-[#b37a00]'}`}>
-                  Completed Benchmarks (Hyd & Bengaluru)
-                </NavLink>
+            {/* Projects Portfolio by City */}
+            <div className="pt-2">
+              <span className="text-[11px] font-black uppercase tracking-wider text-slate-400 block mb-2 px-2">Projects Portfolio</span>
+              
+              {/* Hyderabad */}
+              <div className="mb-3">
+                <span className="text-xs font-black text-slate-900 uppercase tracking-wider flex items-center gap-1.5 px-2 mb-1">
+                  <MapPin className="w-3.5 h-3.5 text-[#b37a00]" />
+                  Hyderabad Projects
+                </span>
+                <div className="space-y-0.5 pl-4 border-l-2 border-amber-300 ml-3">
+                  <NavLink to="/ongoing-projects?city=hyderabad" onClick={() => setMobileMenuOpen(false)} className={({ isActive }) => `flex items-center min-h-[36px] py-1 px-2 text-xs font-semibold rounded-lg transition-colors ${isActive ? 'text-[#b37a00] font-bold' : 'text-slate-700 hover:text-[#b37a00]'}`}>
+                    Ongoing: Arrjava Farms &amp; Oak Tree
+                  </NavLink>
+                  <NavLink to="/completed-projects?city=hyderabad" onClick={() => setMobileMenuOpen(false)} className={({ isActive }) => `flex items-center min-h-[36px] py-1 px-2 text-xs font-semibold rounded-lg transition-colors ${isActive ? 'text-[#b37a00] font-bold' : 'text-slate-700 hover:text-[#b37a00]'}`}>
+                    Completed: Orchid Bloom, Aurum, Florance
+                  </NavLink>
+                  <NavLink to="/upcoming-projects?city=hyderabad" onClick={() => setMobileMenuOpen(false)} className={({ isActive }) => `flex items-center min-h-[36px] py-1 px-2 text-xs font-semibold rounded-lg transition-colors ${isActive ? 'text-[#b37a00] font-bold' : 'text-slate-700 hover:text-[#b37a00]'}`}>
+                    Upcoming: Priority Launches
+                  </NavLink>
+                </div>
+              </div>
+
+              {/* Bengaluru */}
+              <div>
+                <span className="text-xs font-black text-slate-900 uppercase tracking-wider flex items-center gap-1.5 px-2 mb-1">
+                  <MapPin className="w-3.5 h-3.5 text-emerald-700" />
+                  Bengaluru Projects
+                </span>
+                <div className="space-y-0.5 pl-4 border-l-2 border-emerald-300 ml-3">
+                  <NavLink to="/ongoing-projects?city=bengaluru" onClick={() => setMobileMenuOpen(false)} className={({ isActive }) => `flex items-center min-h-[36px] py-1 px-2 text-xs font-semibold rounded-lg transition-colors ${isActive ? 'text-[#b37a00] font-bold' : 'text-slate-700 hover:text-[#b37a00]'}`}>
+                    Ongoing: Expansion Agro Phases
+                  </NavLink>
+                  <NavLink to="/completed-projects?city=bengaluru" onClick={() => setMobileMenuOpen(false)} className={({ isActive }) => `flex items-center min-h-[36px] py-1 px-2 text-xs font-semibold rounded-lg transition-colors ${isActive ? 'text-[#b37a00] font-bold' : 'text-slate-700 hover:text-[#b37a00]'}`}>
+                    Completed: 7 Delivered Landmarks
+                  </NavLink>
+                  <NavLink to="/upcoming-projects?city=bengaluru" onClick={() => setMobileMenuOpen(false)} className={({ isActive }) => `flex items-center min-h-[36px] py-1 px-2 text-xs font-semibold rounded-lg transition-colors ${isActive ? 'text-[#b37a00] font-bold' : 'text-slate-700 hover:text-[#b37a00]'}`}>
+                    Upcoming: Polam &amp; Serene Villas
+                  </NavLink>
+                </div>
               </div>
             </div>
 

@@ -324,7 +324,7 @@ export default function ModelOrganic({ currency, onSelectProperty, onOpenViewing
           </div>
 
           <div className="text-[10px] text-[#a8a29e]">
-            © {new Date().getFullYear()} Abhista Infra’s. Atelier Edition.
+            © {new Date().getFullYear()} Abhista Infras. Atelier Edition.
           </div>
         </div>
       </footer>

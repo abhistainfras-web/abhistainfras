@@ -100,6 +100,11 @@ export default function App() {
             />
 
             <Route
+              path="/upcoming-projects"
+              element={<UpcomingProjectsPage onOpenVisitModal={handleOpenViewingModal} />}
+            />
+
+            <Route
               path="/projects/:id"
               element={<ProjectDetailPage onOpenVisitModal={handleOpenViewingModal} />}
             />

@@ -7,7 +7,7 @@ export default function ModelHeritage({ currency, onSelectProperty, onOpenViewin
   const [selectedEra, setSelectedEra] = useState('all');
 
   const timelineMilestones = [
-    { year: '2016', title: 'Establishment of Abhista Infra’s', desc: 'Founded by Mr. M. Ramachandra Reddy with the vision of transparent plotted land ownership and backward integration.' },
+    { year: '2016', title: 'Establishment of Abhista Infras', desc: 'Founded by Mr. M. Ramachandra Reddy with the vision of transparent plotted land ownership and backward integration.' },
     { year: '2019', title: 'Infrastructure Backward Integration', desc: 'Acquisition of company-owned heavy machinery, civil engineering cadres, and in-house nurseries.' },
     { year: '2022', title: 'Flagship Managed Farmlands', desc: 'Launch of signature Arrjava Farms & Oak Tree Farms along high-growth Hyderabad expressways.' },
     { year: '2026', title: 'Bespoke Luxury Portfolios', desc: 'Over 100+ masterplanned acres delivered across Hyderabad & Bengaluru with 100% clean title track record.' }
@@ -183,7 +183,7 @@ export default function ModelHeritage({ currency, onSelectProperty, onOpenViewin
             </div>
           </div>
           <div className="text-center md:text-right text-[10px] text-slate-500">
-            © 2006–{new Date().getFullYear()} Abhista Infra’s. Royal Heritage Edition.
+            © 2006–{new Date().getFullYear()} Abhista Infras. Royal Heritage Edition.
           </div>
         </div>
       </footer>

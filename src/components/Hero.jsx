@@ -56,7 +56,7 @@ export default function Hero({
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-gold-400/30 bg-black/50 backdrop-blur-md mb-6 animate-fade-in">
           <Award className="w-3.5 h-3.5 text-gold-400" />
           <span className="text-[11px] font-medium tracking-[0.25em] text-gold-300 uppercase">
-            Abhista Infra’s • Established 2016 • Hyderabad & Bengaluru
+            Abhista Infras • Established 2016 • Hyderabad & Bengaluru
           </span>
         </div>
 
